@@ -1,0 +1,619 @@
+group,check,expected,actual,difference,tolerance,result,source,note
+A. Value found on source page,revenues_plan,189.0,189.0,0.0,0.0,PASS,all pages of this file,
+A. Value found on source page,expenses_plan,331.0,331.0,0.0,0.0,PASS,all pages of this file,
+A. Value found on source page,balance_plan,45.0,45.0,0.0,0.0,PASS,all pages of this file,
+A. Value found on source page,variance_2025_programme,270.0,270.0,0.0,0.0,PASS,all pages of this file,
+A. Value found on source page,variance_2025_nature,319.0,319.0,0.0,0.0,PASS,all pages of this file, | 9 values on letter-spaced rows not searchable as text; verified by sum/balance checks B and D
+A. Value found on source page,budget_2026_final,162.0,162.0,0.0,0.0,PASS,all pages of this file, | 6 values on letter-spaced rows not searchable as text; verified by sum/balance checks B and D
+B. Sub-lines = parent (MTP revenues),Revenues = sum of 9 sub-lines | {'year': 2026},1463.2,1463.2,0.0,0.5,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.28,
+B. Sub-lines = parent (MTP revenues),Additional contributions = sum of 2 sub-lines | {'year': 2026},21.0,21.0,0.0,0.15,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.28,
+B. Sub-lines = parent (MTP revenues),Other revenues = sum of 7 sub-lines | {'year': 2026},69.9,70.0,0.1,0.4,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.28,
+B. Sub-lines = parent (MTP revenues),Revenues = sum of 9 sub-lines | {'year': 2027},1436.9,1437.0,0.1,0.5,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.28,
+B. Sub-lines = parent (MTP revenues),Additional contributions = sum of 2 sub-lines | {'year': 2027},18.0,18.0,0.0,0.15,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.28,
+B. Sub-lines = parent (MTP revenues),Other revenues = sum of 7 sub-lines | {'year': 2027},58.5,58.4,-0.1,0.4,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.28,
+B. Sub-lines = parent (MTP revenues),Revenues = sum of 9 sub-lines | {'year': 2028},1398.1,1398.2,0.1,0.5,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.28,
+B. Sub-lines = parent (MTP revenues),Additional contributions = sum of 2 sub-lines | {'year': 2028},7.7,7.7,0.0,0.15,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.28,
+B. Sub-lines = parent (MTP revenues),Other revenues = sum of 7 sub-lines | {'year': 2028},44.1,44.1,0.0,0.4,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.28,
+B. Sub-lines = parent (MTP revenues),Revenues = sum of 9 sub-lines | {'year': 2029},1380.0,1380.2,0.2,0.5,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.28,
+B. Sub-lines = parent (MTP revenues),Additional contributions = sum of 2 sub-lines | {'year': 2029},2.2,2.2,0.0,0.15,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.28,
+B. Sub-lines = parent (MTP revenues),Other revenues = sum of 7 sub-lines | {'year': 2029},36.7,36.7,0.0,0.4,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.28,
+B. Sub-lines = parent (MTP revenues),Revenues = sum of 9 sub-lines | {'year': 2030},1376.0,1376.0,0.0,0.5,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.28,
+B. Sub-lines = parent (MTP revenues),Additional contributions = sum of 2 sub-lines | {'year': 2030},0.9,0.9,0.0,0.15,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.28,
+B. Sub-lines = parent (MTP revenues),Other revenues = sum of 7 sub-lines | {'year': 2030},36.6,36.6,0.0,0.4,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.28,
+B. Sub-lines = parent (MTP revenues),Revenues = sum of 9 sub-lines | {'year': 2031},1370.0,1370.1,0.1,0.5,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.28,
+B. Sub-lines = parent (MTP revenues),Additional contributions = sum of 2 sub-lines | {'year': 2031},0.3,0.3,0.0,0.15,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.28,
+B. Sub-lines = parent (MTP revenues),Other revenues = sum of 7 sub-lines | {'year': 2031},35.5,35.5,0.0,0.4,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.28,
+B. Sub-lines = parent (MTP revenues 2032+),Revenues = sum of 7 sub-lines | {'year': 2032},1368.0,1367.0,-1.0,4.0,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.28,
+B. Sub-lines = parent (MTP revenues 2032+),Other revenues = sum of 7 sub-lines | {'year': 2032},35.0,35.0,0.0,4.0,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.28,
+B. Sub-lines = parent (MTP revenues 2032+),Revenues = sum of 7 sub-lines | {'year': 2033},1367.0,1367.0,0.0,4.0,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.28,
+B. Sub-lines = parent (MTP revenues 2032+),Other revenues = sum of 7 sub-lines | {'year': 2033},35.0,35.0,0.0,4.0,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.28,
+B. Sub-lines = parent (MTP revenues 2032+),Revenues = sum of 7 sub-lines | {'year': 2034},1367.0,1366.0,-1.0,4.0,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.28,
+B. Sub-lines = parent (MTP revenues 2032+),Other revenues = sum of 7 sub-lines | {'year': 2034},35.0,35.0,0.0,4.0,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.28,
+B. Sub-lines = parent (MTP revenues 2032+),Revenues = sum of 7 sub-lines | {'year': 2035},1366.0,1365.0,-1.0,4.0,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.28,
+B. Sub-lines = parent (MTP revenues 2032+),Other revenues = sum of 7 sub-lines | {'year': 2035},35.0,35.0,0.0,4.0,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.28,
+B. Sub-lines = parent (MTP revenues 2032+),Revenues = sum of 7 sub-lines | {'year': 2036},1366.0,1365.0,-1.0,4.0,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.28,
+B. Sub-lines = parent (MTP revenues 2032+),Other revenues = sum of 7 sub-lines | {'year': 2036},35.0,35.0,0.0,4.0,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.28,
+B. Sub-lines = parent (MTP expenses),Expenses = sum of 2 sub-lines | {'year': 2026},1558.0,1558.0,0.0,0.15,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.32,
+B. Sub-lines = parent (MTP expenses),Running of scientific programmes and support = sum of 2 sub-lines | {'year': 2026},1163.2,1163.3,0.1,0.15,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.32,
+B. Sub-lines = parent (MTP expenses),Scientific programmes = sum of 2 sub-lines | {'year': 2026},551.8,551.8,0.0,0.15,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.32,
+B. Sub-lines = parent (MTP expenses),Infrastructure and services = sum of 3 sub-lines | {'year': 2026},611.5,611.4,-0.1,0.2,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.32,
+B. Sub-lines = parent (MTP expenses),Centralised expenses = sum of 5 sub-lines | {'year': 2026},216.5,216.5,0.0,0.3,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.32,
+B. Sub-lines = parent (MTP expenses),Scientific projects = sum of 5 sub-lines | {'year': 2026},394.8,394.8,0.0,0.3,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.32,
+B. Sub-lines = parent (MTP expenses),LHC upgrades = sum of 3 sub-lines | {'year': 2026},187.6,187.6,0.0,0.2,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.32,
+B. Sub-lines = parent (MTP expenses),Future colliders studies = sum of 3 sub-lines | {'year': 2026},69.6,69.6,0.0,0.2,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.32,
+B. Sub-lines = parent (MTP expenses),Scientific diversity projects = sum of 6 sub-lines | {'year': 2026},63.6,63.7,0.1,0.35,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.32,
+B. Sub-lines = parent (MTP expenses),Expenses = sum of 2 sub-lines | {'year': 2027},1548.0,1548.0,0.0,0.15,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.32,
+B. Sub-lines = parent (MTP expenses),Running of scientific programmes and support = sum of 2 sub-lines | {'year': 2027},1162.2,1162.1,-0.1,0.15,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.32,
+B. Sub-lines = parent (MTP expenses),Scientific programmes = sum of 2 sub-lines | {'year': 2027},581.6,581.7,0.1,0.15,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.32,
+B. Sub-lines = parent (MTP expenses),Infrastructure and services = sum of 3 sub-lines | {'year': 2027},580.5,580.5,0.0,0.2,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.32,
+B. Sub-lines = parent (MTP expenses),Centralised expenses = sum of 5 sub-lines | {'year': 2027},174.4,174.4,0.0,0.3,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.32,
+B. Sub-lines = parent (MTP expenses),Scientific projects = sum of 5 sub-lines | {'year': 2027},385.8,385.9,0.1,0.3,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.32,
+B. Sub-lines = parent (MTP expenses),LHC upgrades = sum of 3 sub-lines | {'year': 2027},181.9,181.8,-0.1,0.2,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.32,
+B. Sub-lines = parent (MTP expenses),Future colliders studies = sum of 3 sub-lines | {'year': 2027},66.4,66.4,0.0,0.2,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.32,
+B. Sub-lines = parent (MTP expenses),Scientific diversity projects = sum of 6 sub-lines | {'year': 2027},75.0,74.9,-0.1,0.35,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.32,
+B. Sub-lines = parent (MTP expenses),Expenses = sum of 2 sub-lines | {'year': 2028},1400.0,1400.0,0.0,0.15,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.32,
+B. Sub-lines = parent (MTP expenses),Running of scientific programmes and support = sum of 2 sub-lines | {'year': 2028},1113.1,1113.1,0.0,0.15,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.32,
+B. Sub-lines = parent (MTP expenses),Scientific programmes = sum of 2 sub-lines | {'year': 2028},538.4,538.4,0.0,0.15,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.32,
+B. Sub-lines = parent (MTP expenses),Infrastructure and services = sum of 3 sub-lines | {'year': 2028},574.7,574.6,-0.1,0.2,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.32,
+B. Sub-lines = parent (MTP expenses),Centralised expenses = sum of 5 sub-lines | {'year': 2028},176.8,176.8,0.0,0.3,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.32,
+B. Sub-lines = parent (MTP expenses),Scientific projects = sum of 5 sub-lines | {'year': 2028},286.9,287.0,0.1,0.3,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.32,
+B. Sub-lines = parent (MTP expenses),LHC upgrades = sum of 3 sub-lines | {'year': 2028},152.4,152.4,0.0,0.2,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.32,
+B. Sub-lines = parent (MTP expenses),Future colliders studies = sum of 3 sub-lines | {'year': 2028},41.2,41.2,-0.0,0.2,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.32,
+B. Sub-lines = parent (MTP expenses),Scientific diversity projects = sum of 6 sub-lines | {'year': 2028},53.1,53.2,0.1,0.35,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.32,
+B. Sub-lines = parent (MTP expenses),Expenses = sum of 2 sub-lines | {'year': 2029},1309.4,1309.5,0.1,0.15,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.32,
+B. Sub-lines = parent (MTP expenses),Running of scientific programmes and support = sum of 2 sub-lines | {'year': 2029},1107.4,1107.3,-0.1,0.15,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.32,
+B. Sub-lines = parent (MTP expenses),Scientific programmes = sum of 2 sub-lines | {'year': 2029},516.1,516.1,0.0,0.15,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.32,
+B. Sub-lines = parent (MTP expenses),Infrastructure and services = sum of 3 sub-lines | {'year': 2029},591.2,591.3,0.1,0.2,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.32,
+B. Sub-lines = parent (MTP expenses),Centralised expenses = sum of 5 sub-lines | {'year': 2029},221.7,221.6,-0.1,0.3,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.32,
+B. Sub-lines = parent (MTP expenses),Scientific projects = sum of 5 sub-lines | {'year': 2029},202.1,202.0,-0.1,0.3,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.32,
+B. Sub-lines = parent (MTP expenses),LHC upgrades = sum of 3 sub-lines | {'year': 2029},98.0,98.0,0.0,0.2,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.32,
+B. Sub-lines = parent (MTP expenses),Future colliders studies = sum of 3 sub-lines | {'year': 2029},34.2,34.2,0.0,0.2,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.32,
+B. Sub-lines = parent (MTP expenses),Scientific diversity projects = sum of 6 sub-lines | {'year': 2029},37.3,37.4,0.1,0.35,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.32,
+B. Sub-lines = parent (MTP expenses),Expenses = sum of 2 sub-lines | {'year': 2030},1223.2,1223.2,0.0,0.15,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.32,
+B. Sub-lines = parent (MTP expenses),Running of scientific programmes and support = sum of 2 sub-lines | {'year': 2030},1088.2,1088.2,0.0,0.15,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.32,
+B. Sub-lines = parent (MTP expenses),Scientific programmes = sum of 2 sub-lines | {'year': 2030},497.0,496.9,-0.1,0.15,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.32,
+B. Sub-lines = parent (MTP expenses),Infrastructure and services = sum of 3 sub-lines | {'year': 2030},591.2,591.2,0.0,0.2,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.32,
+B. Sub-lines = parent (MTP expenses),Centralised expenses = sum of 5 sub-lines | {'year': 2030},251.5,251.5,0.0,0.3,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.32,
+B. Sub-lines = parent (MTP expenses),Scientific projects = sum of 5 sub-lines | {'year': 2030},135.0,135.0,0.0,0.3,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.32,
+B. Sub-lines = parent (MTP expenses),LHC upgrades = sum of 3 sub-lines | {'year': 2030},45.2,45.1,-0.1,0.2,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.32,
+B. Sub-lines = parent (MTP expenses),Future colliders studies = sum of 3 sub-lines | {'year': 2030},31.3,31.3,0.0,0.2,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.32,
+B. Sub-lines = parent (MTP expenses),Scientific diversity projects = sum of 6 sub-lines | {'year': 2030},30.4,30.3,-0.1,0.35,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.32,
+B. Sub-lines = parent (MTP expenses),Expenses = sum of 2 sub-lines | {'year': 2031},1210.2,1210.2,0.0,0.15,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.32,
+B. Sub-lines = parent (MTP expenses),Running of scientific programmes and support = sum of 2 sub-lines | {'year': 2031},1088.5,1088.5,0.0,0.15,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.32,
+B. Sub-lines = parent (MTP expenses),Scientific programmes = sum of 2 sub-lines | {'year': 2031},475.0,475.0,0.0,0.15,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.32,
+B. Sub-lines = parent (MTP expenses),Infrastructure and services = sum of 3 sub-lines | {'year': 2031},613.5,613.5,0.0,0.2,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.32,
+B. Sub-lines = parent (MTP expenses),Centralised expenses = sum of 5 sub-lines | {'year': 2031},252.6,252.5,-0.1,0.3,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.32,
+B. Sub-lines = parent (MTP expenses),Scientific projects = sum of 5 sub-lines | {'year': 2031},121.7,121.8,0.1,0.3,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.32,
+B. Sub-lines = parent (MTP expenses),LHC upgrades = sum of 3 sub-lines | {'year': 2031},12.4,12.5,0.1,0.2,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.32,
+B. Sub-lines = parent (MTP expenses),Future colliders studies = sum of 3 sub-lines | {'year': 2031},34.8,34.8,0.0,0.2,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.32,
+B. Sub-lines = parent (MTP expenses),Scientific diversity projects = sum of 6 sub-lines | {'year': 2031},37.9,38.0,0.1,0.35,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.32,
+B. Sub-lines = parent (MTP expenses 2032+),Expenses = sum of 2 sub-lines | {'year': 2032},1187.0,1188.0,1.0,1.5,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.32,
+B. Sub-lines = parent (MTP expenses 2032+),Running of scientific programmes and support = sum of 2 sub-lines | {'year': 2032},1077.0,1077.0,0.0,1.5,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.32,
+B. Sub-lines = parent (MTP expenses 2032+),Scientific programmes = sum of 2 sub-lines | {'year': 2032},472.0,472.0,0.0,1.5,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.32,
+B. Sub-lines = parent (MTP expenses 2032+),Infrastructure and services = sum of 3 sub-lines | {'year': 2032},605.0,604.0,-1.0,2.0,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.32,
+B. Sub-lines = parent (MTP expenses 2032+),Centralised expenses = sum of 5 sub-lines | {'year': 2032},251.0,251.0,0.0,3.0,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.32,
+B. Sub-lines = parent (MTP expenses 2032+),Scientific projects = sum of 5 sub-lines | {'year': 2032},111.0,110.0,-1.0,3.0,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.32,
+B. Sub-lines = parent (MTP expenses 2032+),LHC upgrades = sum of 2 sub-lines | {'year': 2032},15.0,15.0,0.0,1.5,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.32,
+B. Sub-lines = parent (MTP expenses 2032+),Future colliders studies = sum of 1 sub-lines | {'year': 2032},31.0,31.0,0.0,1.0,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.32,
+B. Sub-lines = parent (MTP expenses 2032+),Scientific diversity projects = sum of 6 sub-lines | {'year': 2032},34.0,36.0,2.0,3.5,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.32,
+B. Sub-lines = parent (MTP expenses 2032+),Expenses = sum of 2 sub-lines | {'year': 2033},1172.0,1172.0,0.0,1.5,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.32,
+B. Sub-lines = parent (MTP expenses 2032+),Running of scientific programmes and support = sum of 2 sub-lines | {'year': 2033},1078.0,1078.0,0.0,1.5,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.32,
+B. Sub-lines = parent (MTP expenses 2032+),Scientific programmes = sum of 2 sub-lines | {'year': 2033},488.0,488.0,0.0,1.5,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.32,
+B. Sub-lines = parent (MTP expenses 2032+),Infrastructure and services = sum of 3 sub-lines | {'year': 2033},590.0,589.0,-1.0,2.0,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.32,
+B. Sub-lines = parent (MTP expenses 2032+),Centralised expenses = sum of 5 sub-lines | {'year': 2033},248.0,248.0,0.0,3.0,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.32,
+B. Sub-lines = parent (MTP expenses 2032+),Scientific projects = sum of 5 sub-lines | {'year': 2033},94.0,94.0,0.0,3.0,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.32,
+B. Sub-lines = parent (MTP expenses 2032+),LHC upgrades = sum of 2 sub-lines | {'year': 2033},12.0,12.0,0.0,1.5,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.32,
+B. Sub-lines = parent (MTP expenses 2032+),Future colliders studies = sum of 1 sub-lines | {'year': 2033},31.0,31.0,0.0,1.0,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.32,
+B. Sub-lines = parent (MTP expenses 2032+),Scientific diversity projects = sum of 6 sub-lines | {'year': 2033},27.0,27.0,0.0,3.5,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.32,
+B. Sub-lines = parent (MTP expenses 2032+),Expenses = sum of 2 sub-lines | {'year': 2034},1110.0,1110.0,0.0,1.5,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.32,
+B. Sub-lines = parent (MTP expenses 2032+),Running of scientific programmes and support = sum of 2 sub-lines | {'year': 2034},1020.0,1020.0,0.0,1.5,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.32,
+B. Sub-lines = parent (MTP expenses 2032+),Scientific programmes = sum of 2 sub-lines | {'year': 2034},510.0,510.0,0.0,1.5,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.32,
+B. Sub-lines = parent (MTP expenses 2032+),Infrastructure and services = sum of 3 sub-lines | {'year': 2034},510.0,510.0,0.0,2.0,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.32,
+B. Sub-lines = parent (MTP expenses 2032+),Centralised expenses = sum of 5 sub-lines | {'year': 2034},171.0,171.0,0.0,3.0,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.32,
+B. Sub-lines = parent (MTP expenses 2032+),Scientific projects = sum of 5 sub-lines | {'year': 2034},90.0,91.0,1.0,3.0,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.32,
+B. Sub-lines = parent (MTP expenses 2032+),LHC upgrades = sum of 2 sub-lines | {'year': 2034},12.0,12.0,0.0,1.5,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.32,
+B. Sub-lines = parent (MTP expenses 2032+),Future colliders studies = sum of 1 sub-lines | {'year': 2034},31.0,31.0,0.0,1.0,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.32,
+B. Sub-lines = parent (MTP expenses 2032+),Scientific diversity projects = sum of 5 sub-lines | {'year': 2034},24.0,23.0,-1.0,3.0,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.32,
+B. Sub-lines = parent (MTP expenses 2032+),Expenses = sum of 2 sub-lines | {'year': 2035},1137.0,1137.0,0.0,1.5,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.32,
+B. Sub-lines = parent (MTP expenses 2032+),Running of scientific programmes and support = sum of 2 sub-lines | {'year': 2035},1048.0,1048.0,0.0,1.5,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.32,
+B. Sub-lines = parent (MTP expenses 2032+),Scientific programmes = sum of 2 sub-lines | {'year': 2035},509.0,509.0,0.0,1.5,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.32,
+B. Sub-lines = parent (MTP expenses 2032+),Infrastructure and services = sum of 3 sub-lines | {'year': 2035},539.0,539.0,0.0,2.0,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.32,
+B. Sub-lines = parent (MTP expenses 2032+),Centralised expenses = sum of 5 sub-lines | {'year': 2035},200.0,200.0,0.0,3.0,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.32,
+B. Sub-lines = parent (MTP expenses 2032+),Scientific projects = sum of 5 sub-lines | {'year': 2035},89.0,89.0,0.0,3.0,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.32,
+B. Sub-lines = parent (MTP expenses 2032+),LHC upgrades = sum of 2 sub-lines | {'year': 2035},11.0,11.0,0.0,1.5,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.32,
+B. Sub-lines = parent (MTP expenses 2032+),Future colliders studies = sum of 1 sub-lines | {'year': 2035},31.0,31.0,0.0,1.0,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.32,
+B. Sub-lines = parent (MTP expenses 2032+),Scientific diversity projects = sum of 4 sub-lines | {'year': 2035},23.0,23.0,0.0,2.5,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.32,
+B. Sub-lines = parent (MTP expenses 2032+),Expenses = sum of 2 sub-lines | {'year': 2036},1150.0,1150.0,0.0,1.5,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.32,
+B. Sub-lines = parent (MTP expenses 2032+),Running of scientific programmes and support = sum of 2 sub-lines | {'year': 2036},1072.0,1072.0,0.0,1.5,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.32,
+B. Sub-lines = parent (MTP expenses 2032+),Scientific programmes = sum of 2 sub-lines | {'year': 2036},482.0,482.0,0.0,1.5,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.32,
+B. Sub-lines = parent (MTP expenses 2032+),Infrastructure and services = sum of 3 sub-lines | {'year': 2036},590.0,591.0,1.0,2.0,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.32,
+B. Sub-lines = parent (MTP expenses 2032+),Centralised expenses = sum of 5 sub-lines | {'year': 2036},254.0,254.0,0.0,3.0,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.32,
+B. Sub-lines = parent (MTP expenses 2032+),Scientific projects = sum of 5 sub-lines | {'year': 2036},78.0,79.0,1.0,3.0,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.32,
+B. Sub-lines = parent (MTP expenses 2032+),LHC upgrades = sum of 1 sub-lines | {'year': 2036},1.0,1.0,0.0,1.0,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.32,
+B. Sub-lines = parent (MTP expenses 2032+),Future colliders studies = sum of 1 sub-lines | {'year': 2036},31.0,31.0,0.0,1.0,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.32,
+B. Sub-lines = parent (MTP expenses 2032+),Scientific diversity projects = sum of 4 sub-lines | {'year': 2036},23.0,23.0,0.0,2.5,PASS,Medium-Term Plan 2027–2031 and Draft Budget 2027 p.32,
+B. Sub-lines = parent (APR 2025 revenues),Revenues = sum of 9 sub-lines | {'measure': 'Final Budget'},1429.1,1429.2,0.1,0.5,PASS,Annual Progress Report 2025 p.24,
+B. Sub-lines = parent (APR 2025 revenues),Additional contributions = sum of 2 sub-lines | {'measure': 'Final Budget'},9.7,9.7,0.0,0.15,PASS,Annual Progress Report 2025 p.24,
+B. Sub-lines = parent (APR 2025 revenues),Other revenues = sum of 7 sub-lines | {'measure': 'Final Budget'},65.5,65.4,-0.1,0.4,PASS,Annual Progress Report 2025 p.24,
+B. Sub-lines = parent (APR 2025 revenues),Revenues = sum of 10 sub-lines | {'measure': 'Out-Turn'},1438.3,1438.3,0.0,0.55,PASS,Annual Progress Report 2025 p.24,
+B. Sub-lines = parent (APR 2025 revenues),Additional contributions = sum of 2 sub-lines | {'measure': 'Out-Turn'},6.1,6.1,0.0,0.15,PASS,Annual Progress Report 2025 p.24,
+B. Sub-lines = parent (APR 2025 revenues),Other revenues = sum of 7 sub-lines | {'measure': 'Out-Turn'},81.3,81.3,0.0,0.4,PASS,Annual Progress Report 2025 p.24,
+B. Sub-lines = parent (APR 2025 revenues),Revenues = sum of 10 sub-lines | {'measure': 'Revised Budget'},1445.3,1445.1,-0.2,0.55,PASS,Annual Progress Report 2025 p.24,
+B. Sub-lines = parent (APR 2025 revenues),Additional contributions = sum of 2 sub-lines | {'measure': 'Revised Budget'},16.6,16.7,0.1,0.15,PASS,Annual Progress Report 2025 p.24,
+B. Sub-lines = parent (APR 2025 revenues),Other revenues = sum of 7 sub-lines | {'measure': 'Revised Budget'},72.1,72.1,0.0,0.4,PASS,Annual Progress Report 2025 p.24,
+B. Sub-lines = parent (FB26 revenues),Revenues = sum of 10 sub-lines | {'measure': 'Final Budget'},1444.5,1444.5,0.0,0.55,PASS,Final Budget 2026 p.10,
+B. Sub-lines = parent (FB26 revenues),Additional contributions = sum of 2 sub-lines | {'measure': 'Final Budget'},13.6,13.6,0.0,0.15,PASS,Final Budget 2026 p.10,
+B. Sub-lines = parent (FB26 revenues),Other revenues = sum of 8 sub-lines | {'measure': 'Final Budget'},65.8,65.9,0.1,0.45,PASS,Final Budget 2026 p.10,
+B. Sub-lines = parent (FB26 revenues),Revenues = sum of 10 sub-lines | {'measure': 'Probable (FB26)'},1441.7,1441.6,-0.1,0.55,PASS,Final Budget 2026 p.10,
+B. Sub-lines = parent (FB26 revenues),Additional contributions = sum of 2 sub-lines | {'measure': 'Probable (FB26)'},14.9,14.9,-0.0,0.15,PASS,Final Budget 2026 p.10,
+B. Sub-lines = parent (FB26 revenues),Other revenues = sum of 8 sub-lines | {'measure': 'Probable (FB26)'},71.6,71.6,0.0,0.45,PASS,Final Budget 2026 p.10,
+B. Sub-lines = parent (APR 2025 expenses),Expenses = sum of 2 sub-lines | {'measure': 'Final Budget'},1490.1,1490.2,0.1,0.15,PASS,Annual Progress Report 2025 p.27,
+B. Sub-lines = parent (APR 2025 expenses),Running of scientific programmes and support = sum of 2 sub-lines | {'measure': 'Final Budget'},1113.9,1113.9,0.0,0.15,PASS,Annual Progress Report 2025 p.27,
+B. Sub-lines = parent (APR 2025 expenses),Scientific programmes = sum of 2 sub-lines | {'measure': 'Final Budget'},507.7,507.6,-0.1,0.15,PASS,Annual Progress Report 2025 p.27,
+B. Sub-lines = parent (APR 2025 expenses),Infrastructure and services = sum of 3 sub-lines | {'measure': 'Final Budget'},606.2,606.2,0.0,0.2,PASS,Annual Progress Report 2025 p.27,
+B. Sub-lines = parent (APR 2025 expenses),Centralised expenses = sum of 5 sub-lines | {'measure': 'Final Budget'},233.6,233.6,0.0,0.3,PASS,Annual Progress Report 2025 p.27,
+B. Sub-lines = parent (APR 2025 expenses),Scientific projects = sum of 5 sub-lines | {'measure': 'Final Budget'},376.3,376.2,-0.1,0.3,PASS,Annual Progress Report 2025 p.27,
+B. Sub-lines = parent (APR 2025 expenses),LHC upgrades = sum of 3 sub-lines | {'measure': 'Final Budget'},198.2,198.3,0.1,0.2,PASS,Annual Progress Report 2025 p.27,
+B. Sub-lines = parent (APR 2025 expenses),Future colliders studies = sum of 3 sub-lines | {'measure': 'Final Budget'},58.5,58.6,0.1,0.2,PASS,Annual Progress Report 2025 p.27,
+B. Sub-lines = parent (APR 2025 expenses),Scientific diversity projects = sum of 5 sub-lines | {'measure': 'Final Budget'},61.6,61.6,-0.0,0.3,PASS,Annual Progress Report 2025 p.27,
+B. Sub-lines = parent (APR 2025 expenses),Expenses = sum of 2 sub-lines | {'measure': 'Out-Turn'},1398.4,1398.5,0.1,0.15,PASS,Annual Progress Report 2025 p.27,
+B. Sub-lines = parent (APR 2025 expenses),Running of scientific programmes and support = sum of 2 sub-lines | {'measure': 'Out-Turn'},1071.3,1071.2,-0.1,0.15,PASS,Annual Progress Report 2025 p.27,
+B. Sub-lines = parent (APR 2025 expenses),Scientific programmes = sum of 2 sub-lines | {'measure': 'Out-Turn'},478.5,478.5,0.0,0.15,PASS,Annual Progress Report 2025 p.27,
+B. Sub-lines = parent (APR 2025 expenses),Infrastructure and services = sum of 3 sub-lines | {'measure': 'Out-Turn'},592.7,592.7,0.0,0.2,PASS,Annual Progress Report 2025 p.27,
+B. Sub-lines = parent (APR 2025 expenses),Centralised expenses = sum of 5 sub-lines | {'measure': 'Out-Turn'},231.7,231.7,0.0,0.3,PASS,Annual Progress Report 2025 p.27,
+B. Sub-lines = parent (APR 2025 expenses),Scientific projects = sum of 5 sub-lines | {'measure': 'Out-Turn'},327.2,327.2,0.0,0.3,PASS,Annual Progress Report 2025 p.27,
+B. Sub-lines = parent (APR 2025 expenses),LHC upgrades = sum of 3 sub-lines | {'measure': 'Out-Turn'},171.0,171.0,0.0,0.2,PASS,Annual Progress Report 2025 p.27,
+B. Sub-lines = parent (APR 2025 expenses),Future colliders studies = sum of 3 sub-lines | {'measure': 'Out-Turn'},49.0,49.0,0.0,0.2,PASS,Annual Progress Report 2025 p.27,
+B. Sub-lines = parent (APR 2025 expenses),Scientific diversity projects = sum of 5 sub-lines | {'measure': 'Out-Turn'},56.3,56.2,-0.1,0.3,PASS,Annual Progress Report 2025 p.27,
+B. Sub-lines = parent (APR 2025 expenses),Expenses = sum of 2 sub-lines | {'measure': 'Revised Budget'},1481.8,1481.9,0.1,0.15,PASS,Annual Progress Report 2025 p.27,
+B. Sub-lines = parent (APR 2025 expenses),Running of scientific programmes and support = sum of 2 sub-lines | {'measure': 'Revised Budget'},1119.9,1119.8,-0.1,0.15,PASS,Annual Progress Report 2025 p.27,
+B. Sub-lines = parent (APR 2025 expenses),Scientific programmes = sum of 2 sub-lines | {'measure': 'Revised Budget'},515.1,515.1,0.0,0.15,PASS,Annual Progress Report 2025 p.27,
+B. Sub-lines = parent (APR 2025 expenses),Infrastructure and services = sum of 3 sub-lines | {'measure': 'Revised Budget'},604.7,604.7,0.0,0.2,PASS,Annual Progress Report 2025 p.27,
+B. Sub-lines = parent (APR 2025 expenses),Centralised expenses = sum of 5 sub-lines | {'measure': 'Revised Budget'},224.7,224.7,0.0,0.3,PASS,Annual Progress Report 2025 p.27,
+B. Sub-lines = parent (APR 2025 expenses),Scientific projects = sum of 5 sub-lines | {'measure': 'Revised Budget'},362.0,362.0,0.0,0.3,PASS,Annual Progress Report 2025 p.27,
+B. Sub-lines = parent (APR 2025 expenses),LHC upgrades = sum of 3 sub-lines | {'measure': 'Revised Budget'},183.7,183.7,0.0,0.2,PASS,Annual Progress Report 2025 p.27,
+B. Sub-lines = parent (APR 2025 expenses),Future colliders studies = sum of 3 sub-lines | {'measure': 'Revised Budget'},57.5,57.5,-0.0,0.2,PASS,Annual Progress Report 2025 p.27,
+B. Sub-lines = parent (APR 2025 expenses),Scientific diversity projects = sum of 5 sub-lines | {'measure': 'Revised Budget'},61.6,61.7,0.1,0.3,PASS,Annual Progress Report 2025 p.27,
+B. Sub-lines = parent (FB26 expenses),Expenses = sum of 2 sub-lines | {'measure': 'Final Budget'},1526.3,1526.3,0.0,0.15,PASS,Final Budget 2026 p.14,
+B. Sub-lines = parent (FB26 expenses),Running of scientific programmes and support = sum of 2 sub-lines | {'measure': 'Final Budget'},1144.5,1144.5,0.0,0.15,PASS,Final Budget 2026 p.14,
+B. Sub-lines = parent (FB26 expenses),Scientific programmes = sum of 2 sub-lines | {'measure': 'Final Budget'},548.7,548.7,0.0,0.15,PASS,Final Budget 2026 p.14,
+B. Sub-lines = parent (FB26 expenses),Infrastructure and services = sum of 3 sub-lines | {'measure': 'Final Budget'},595.8,595.9,0.1,0.2,PASS,Final Budget 2026 p.14,
+B. Sub-lines = parent (FB26 expenses),Centralised expenses = sum of 5 sub-lines | {'measure': 'Final Budget'},214.9,214.9,0.0,0.3,PASS,Final Budget 2026 p.14,
+B. Sub-lines = parent (FB26 expenses),Scientific projects = sum of 5 sub-lines | {'measure': 'Final Budget'},381.8,381.8,0.0,0.3,PASS,Final Budget 2026 p.14,
+B. Sub-lines = parent (FB26 expenses),LHC upgrades = sum of 3 sub-lines | {'measure': 'Final Budget'},188.2,188.2,0.0,0.2,PASS,Final Budget 2026 p.14,
+B. Sub-lines = parent (FB26 expenses),Future colliders studies = sum of 4 sub-lines | {'measure': 'Final Budget'},73.2,73.2,0.0,0.25,PASS,Final Budget 2026 p.14,
+B. Sub-lines = parent (FB26 expenses),Scientific diversity projects = sum of 5 sub-lines | {'measure': 'Final Budget'},56.7,56.7,-0.0,0.3,PASS,Final Budget 2026 p.14,
+B. Sub-lines = parent (FB26 expenses),Expenses = sum of 2 sub-lines | {'measure': 'Probable (FB26)'},1423.4,1423.4,0.0,0.15,PASS,Final Budget 2026 p.14,
+B. Sub-lines = parent (FB26 expenses),Running of scientific programmes and support = sum of 2 sub-lines | {'measure': 'Probable (FB26)'},1086.0,1086.0,0.0,0.15,PASS,Final Budget 2026 p.14,
+B. Sub-lines = parent (FB26 expenses),Scientific programmes = sum of 2 sub-lines | {'measure': 'Probable (FB26)'},494.5,494.5,0.0,0.15,PASS,Final Budget 2026 p.14,
+B. Sub-lines = parent (FB26 expenses),Infrastructure and services = sum of 3 sub-lines | {'measure': 'Probable (FB26)'},591.5,591.5,0.0,0.2,PASS,Final Budget 2026 p.14,
+B. Sub-lines = parent (FB26 expenses),Centralised expenses = sum of 5 sub-lines | {'measure': 'Probable (FB26)'},221.3,221.3,0.0,0.3,PASS,Final Budget 2026 p.14,
+B. Sub-lines = parent (FB26 expenses),Scientific projects = sum of 5 sub-lines | {'measure': 'Probable (FB26)'},337.4,337.4,0.0,0.3,PASS,Final Budget 2026 p.14,
+B. Sub-lines = parent (FB26 expenses),LHC upgrades = sum of 3 sub-lines | {'measure': 'Probable (FB26)'},172.4,172.4,0.0,0.2,PASS,Final Budget 2026 p.14,
+B. Sub-lines = parent (FB26 expenses),Future colliders studies = sum of 4 sub-lines | {'measure': 'Probable (FB26)'},49.8,49.8,0.0,0.25,PASS,Final Budget 2026 p.14,
+B. Sub-lines = parent (FB26 expenses),Scientific diversity projects = sum of 5 sub-lines | {'measure': 'Probable (FB26)'},61.7,61.7,-0.0,0.3,PASS,Final Budget 2026 p.14,
+B. Sub-lines = parent (APR 2025 materials),Total materials = sum of 2 sub-lines | {'measure': 'Final Budget'},840.15,840.15,0.0,0.015,PASS,Annual Progress Report 2025 p.38,
+B. Sub-lines = parent (APR 2025 materials),Materials expenses = sum of 7 sub-lines | {'measure': 'Final Budget'},837.81,837.81,0.0,0.04,PASS,Annual Progress Report 2025 p.38,
+B. Sub-lines = parent (APR 2025 materials),Industrial services = sum of 2 sub-lines | {'measure': 'Final Budget'},119.66,119.66,0.0,0.015,PASS,Annual Progress Report 2025 p.38,
+B. Sub-lines = parent (APR 2025 materials),Other overheads = sum of 3 sub-lines | {'measure': 'Final Budget'},76.445,76.445,0.0,0.02,PASS,Annual Progress Report 2025 p.38,
+B. Sub-lines = parent (APR 2025 materials),Interest and financial costs = sum of 2 sub-lines | {'measure': 'Final Budget'},2.34,2.34,0.0,0.015,PASS,Annual Progress Report 2025 p.38,
+B. Sub-lines = parent (APR 2025 materials),Total materials = sum of 2 sub-lines | {'measure': 'Out-Turn'},747.716,747.716,0.0,0.015,PASS,Annual Progress Report 2025 p.38,
+B. Sub-lines = parent (APR 2025 materials),Materials expenses = sum of 7 sub-lines | {'measure': 'Out-Turn'},741.586,741.587,0.001,0.04,PASS,Annual Progress Report 2025 p.38,
+B. Sub-lines = parent (APR 2025 materials),Industrial services = sum of 2 sub-lines | {'measure': 'Out-Turn'},124.167,124.167,0.0,0.015,PASS,Annual Progress Report 2025 p.38,
+B. Sub-lines = parent (APR 2025 materials),Other overheads = sum of 3 sub-lines | {'measure': 'Out-Turn'},77.061,77.061,0.0,0.02,PASS,Annual Progress Report 2025 p.38,
+B. Sub-lines = parent (APR 2025 materials),Interest and financial costs = sum of 3 sub-lines | {'measure': 'Out-Turn'},6.13,6.131,0.001,0.02,PASS,Annual Progress Report 2025 p.38,
+B. Sub-lines = parent (APR 2025 materials),Total materials = sum of 2 sub-lines | {'measure': 'Revised Budget'},831.73,831.73,0.0,0.015,PASS,Annual Progress Report 2025 p.38,
+B. Sub-lines = parent (APR 2025 materials),Materials expenses = sum of 7 sub-lines | {'measure': 'Revised Budget'},829.39,829.39,0.0,0.04,PASS,Annual Progress Report 2025 p.38,
+B. Sub-lines = parent (APR 2025 materials),Industrial services = sum of 2 sub-lines | {'measure': 'Revised Budget'},123.59,123.59,0.0,0.015,PASS,Annual Progress Report 2025 p.38,
+B. Sub-lines = parent (APR 2025 materials),Other overheads = sum of 3 sub-lines | {'measure': 'Revised Budget'},75.48,75.48,0.0,0.02,PASS,Annual Progress Report 2025 p.38,
+B. Sub-lines = parent (APR 2025 materials),Interest and financial costs = sum of 2 sub-lines | {'measure': 'Revised Budget'},2.34,2.34,0.0,0.015,PASS,Annual Progress Report 2025 p.38,
+B. Sub-lines = parent (APR 2025 personnel),Total personnel = sum of 2 sub-lines | {'measure': 'Final Budget'},649.995,649.995,0.0,0.015,PASS,Annual Progress Report 2025 p.40,
+B. Sub-lines = parent (APR 2025 personnel),Staff members = sum of 3 sub-lines | {'measure': 'Final Budget'},571.695,571.695,0.0,0.02,PASS,Annual Progress Report 2025 p.40,
+B. Sub-lines = parent (APR 2025 personnel),Basic salaries (including saved leave) = sum of 3 sub-lines | {'measure': 'Final Budget'},371.23,371.23,0.0,0.02,PASS,Annual Progress Report 2025 p.40,
+B. Sub-lines = parent (APR 2025 personnel),Allowances = sum of 5 sub-lines | {'measure': 'Final Budget'},73.305,73.305,-0.0,0.03,PASS,Annual Progress Report 2025 p.40,
+B. Sub-lines = parent (APR 2025 personnel),Social contributions = sum of 2 sub-lines | {'measure': 'Final Budget'},127.16,127.16,0.0,0.015,PASS,Annual Progress Report 2025 p.40,
+B. Sub-lines = parent (APR 2025 personnel),Centralised personnel budget = sum of 2 sub-lines | {'measure': 'Final Budget'},78.3,78.3,0.0,0.015,PASS,Annual Progress Report 2025 p.40,
+B. Sub-lines = parent (APR 2025 personnel),Centralised personnel expenses = sum of 2 sub-lines | {'measure': 'Final Budget'},38.62,38.62,0.0,0.015,PASS,Annual Progress Report 2025 p.40,
+B. Sub-lines = parent (APR 2025 personnel),"Installation, recruitment and termination of contracts = sum of 2 sub-lines | {'measure': 'Final Budget'}",9.655,9.655,0.0,0.015,PASS,Annual Progress Report 2025 p.40,
+B. Sub-lines = parent (APR 2025 personnel),Contribution to health insurance for pensioners incl. long-term care = sum of 2 sub-lines | {'measure': 'Final Budget'},28.965,28.965,0.0,0.015,PASS,Annual Progress Report 2025 p.40,
+B. Sub-lines = parent (APR 2025 personnel),Total personnel = sum of 2 sub-lines | {'measure': 'Out-Turn'},650.699,650.699,0.0,0.015,PASS,Annual Progress Report 2025 p.40,
+B. Sub-lines = parent (APR 2025 personnel),Staff members = sum of 4 sub-lines | {'measure': 'Out-Turn'},572.707,572.707,0.0,0.025,PASS,Annual Progress Report 2025 p.40,
+B. Sub-lines = parent (APR 2025 personnel),Basic salaries (including saved leave) = sum of 3 sub-lines | {'measure': 'Out-Turn'},367.022,367.023,0.001,0.02,PASS,Annual Progress Report 2025 p.40,
+B. Sub-lines = parent (APR 2025 personnel),Allowances = sum of 5 sub-lines | {'measure': 'Out-Turn'},72.387,72.387,0.0,0.03,PASS,Annual Progress Report 2025 p.40,
+B. Sub-lines = parent (APR 2025 personnel),Social contributions = sum of 2 sub-lines | {'measure': 'Out-Turn'},126.218,126.218,0.0,0.015,PASS,Annual Progress Report 2025 p.40,
+B. Sub-lines = parent (APR 2025 personnel),Centralised personnel budget = sum of 2 sub-lines | {'measure': 'Out-Turn'},77.992,77.992,-0.0,0.015,PASS,Annual Progress Report 2025 p.40,
+B. Sub-lines = parent (APR 2025 personnel),Centralised personnel expenses = sum of 2 sub-lines | {'measure': 'Out-Turn'},39.866,40.503,0.637,0.015,EXPLAINED,Annual Progress Report 2025 p.40,"APR p.40 footnote 2: out-turn includes -637 kCHF change in shift-work provision, so it does not equal the sum of its sub-categories"
+B. Sub-lines = parent (APR 2025 personnel),"Installation, recruitment and termination of contracts = sum of 2 sub-lines | {'measure': 'Out-Turn'}",11.764,11.765,0.001,0.015,PASS,Annual Progress Report 2025 p.40,
+B. Sub-lines = parent (APR 2025 personnel),Contribution to health insurance for pensioners incl. long-term care = sum of 2 sub-lines | {'measure': 'Out-Turn'},28.739,28.739,-0.0,0.015,PASS,Annual Progress Report 2025 p.40,
+B. Sub-lines = parent (APR 2025 personnel),Total personnel = sum of 2 sub-lines | {'measure': 'Revised Budget'},650.075,650.075,0.0,0.015,PASS,Annual Progress Report 2025 p.40,
+B. Sub-lines = parent (APR 2025 personnel),Staff members = sum of 3 sub-lines | {'measure': 'Revised Budget'},573.265,573.265,0.0,0.02,PASS,Annual Progress Report 2025 p.40,
+B. Sub-lines = parent (APR 2025 personnel),Basic salaries (including saved leave) = sum of 3 sub-lines | {'measure': 'Revised Budget'},371.995,371.995,0.0,0.02,PASS,Annual Progress Report 2025 p.40,
+B. Sub-lines = parent (APR 2025 personnel),Allowances = sum of 5 sub-lines | {'measure': 'Revised Budget'},73.765,73.765,0.0,0.03,PASS,Annual Progress Report 2025 p.40,
+B. Sub-lines = parent (APR 2025 personnel),Social contributions = sum of 2 sub-lines | {'measure': 'Revised Budget'},127.505,127.505,0.0,0.015,PASS,Annual Progress Report 2025 p.40,
+B. Sub-lines = parent (APR 2025 personnel),Centralised personnel budget = sum of 2 sub-lines | {'measure': 'Revised Budget'},76.81,76.81,0.0,0.015,PASS,Annual Progress Report 2025 p.40,
+B. Sub-lines = parent (APR 2025 personnel),Centralised personnel expenses = sum of 2 sub-lines | {'measure': 'Revised Budget'},38.875,38.875,0.0,0.015,PASS,Annual Progress Report 2025 p.40,
+B. Sub-lines = parent (APR 2025 personnel),"Installation, recruitment and termination of contracts = sum of 2 sub-lines | {'measure': 'Revised Budget'}",10.14,10.14,-0.0,0.015,PASS,Annual Progress Report 2025 p.40,
+B. Sub-lines = parent (APR 2025 personnel),Contribution to health insurance for pensioners incl. long-term care = sum of 2 sub-lines | {'measure': 'Revised Budget'},28.735,28.735,0.0,0.015,PASS,Annual Progress Report 2025 p.40,
+B. Sub-lines = parent (APR 2025 energy and water),Total energy = sum of 2 sub-lines | {'measure': 'Final Budget'},97.4,97.4,0.0,0.15,PASS,Annual Progress Report 2025 p.43,
+B. Sub-lines = parent (APR 2025 energy and water),Energy and water (baseload) = sum of 3 sub-lines | {'measure': 'Final Budget'},17.0,17.1,0.1,0.2,PASS,Annual Progress Report 2025 p.43,
+B. Sub-lines = parent (APR 2025 energy and water),Energy for basic programmes = sum of 4 sub-lines | {'measure': 'Final Budget'},80.4,80.4,0.0,0.25,PASS,Annual Progress Report 2025 p.43,
+B. Sub-lines = parent (APR 2025 energy and water),Accelerators = sum of 3 sub-lines | {'measure': 'Final Budget'},23.4,23.4,0.0,0.2,PASS,Annual Progress Report 2025 p.43,
+B. Sub-lines = parent (APR 2025 energy and water),Total energy = sum of 2 sub-lines | {'measure': 'Out-Turn'},91.3,91.3,0.0,0.15,PASS,Annual Progress Report 2025 p.43,
+B. Sub-lines = parent (APR 2025 energy and water),Energy and water (baseload) = sum of 3 sub-lines | {'measure': 'Out-Turn'},15.5,15.5,0.0,0.2,PASS,Annual Progress Report 2025 p.43,
+B. Sub-lines = parent (APR 2025 energy and water),Energy for basic programmes = sum of 4 sub-lines | {'measure': 'Out-Turn'},75.8,75.8,0.0,0.25,PASS,Annual Progress Report 2025 p.43,
+B. Sub-lines = parent (APR 2025 energy and water),Accelerators = sum of 3 sub-lines | {'measure': 'Out-Turn'},23.8,23.7,-0.1,0.2,PASS,Annual Progress Report 2025 p.43,
+B. Sub-lines = parent (APR 2025 energy and water),Total energy = sum of 2 sub-lines | {'measure': 'Revised Budget'},93.0,93.0,0.0,0.15,PASS,Annual Progress Report 2025 p.43,
+B. Sub-lines = parent (APR 2025 energy and water),Energy and water (baseload) = sum of 3 sub-lines | {'measure': 'Revised Budget'},15.9,15.9,0.0,0.2,PASS,Annual Progress Report 2025 p.43,
+B. Sub-lines = parent (APR 2025 energy and water),Energy for basic programmes = sum of 4 sub-lines | {'measure': 'Revised Budget'},77.1,77.1,0.0,0.25,PASS,Annual Progress Report 2025 p.43,
+B. Sub-lines = parent (APR 2025 energy and water),Accelerators = sum of 3 sub-lines | {'measure': 'Revised Budget'},22.5,22.5,0.0,0.2,PASS,Annual Progress Report 2025 p.43,
+C. MTP row total,Revenues | Total 2026-2031,8424.0,8424.2,0.2,1.0,PASS,MTP p.28,totals rounded to 1 MCHF; 2032+ years also rounded to 1 MCHF
+C. MTP row total,Revenues | Total 2026-2036,15259.0,15258.2,-0.8,3.0,PASS,MTP p.28,totals rounded to 1 MCHF; 2032+ years also rounded to 1 MCHF
+C. MTP row total,Member States' contributions | Total 2026-2031,7394.0,7394.2,0.2,1.0,PASS,MTP p.28,totals rounded to 1 MCHF; 2032+ years also rounded to 1 MCHF
+C. MTP row total,Member States' contributions | Total 2026-2036,13555.0,13554.2,-0.8,3.0,PASS,MTP p.28,totals rounded to 1 MCHF; 2032+ years also rounded to 1 MCHF
+C. MTP row total,Associate Member States' contributions | Total 2026-2031,284.0,284.1,0.1,1.0,PASS,MTP p.28,totals rounded to 1 MCHF; 2032+ years also rounded to 1 MCHF
+C. MTP row total,Associate Member States' contributions | Total 2026-2036,523.0,524.1,1.1,3.0,PASS,MTP p.28,totals rounded to 1 MCHF; 2032+ years also rounded to 1 MCHF
+C. MTP row total,Special contributions to HL-LHC | Total 2026-2031,35.0,34.6,-0.4,1.0,PASS,MTP p.28,totals rounded to 1 MCHF; 2032+ years also rounded to 1 MCHF
+C. MTP row total,Special contributions to HL-LHC | Total 2026-2036,35.0,34.6,-0.4,3.0,PASS,MTP p.28,totals rounded to 1 MCHF; 2032+ years also rounded to 1 MCHF
+C. MTP row total,EU contributions | Total 2026-2031,58.0,57.7,-0.3,1.0,PASS,MTP p.28,totals rounded to 1 MCHF; 2032+ years also rounded to 1 MCHF
+C. MTP row total,EU contributions | Total 2026-2036,98.0,97.7,-0.3,3.0,PASS,MTP p.28,totals rounded to 1 MCHF; 2032+ years also rounded to 1 MCHF
+C. MTP row total,Additional contributions | Total 2026-2031,50.0,50.1,0.1,1.0,PASS,MTP p.28,totals rounded to 1 MCHF; 2032+ years also rounded to 1 MCHF
+C. MTP row total,Additional contributions | Total 2026-2036,50.0,50.1,0.1,3.0,PASS,MTP p.28,totals rounded to 1 MCHF; 2032+ years also rounded to 1 MCHF
+C. MTP row total,"HFM, FCC, AWAKE, FAIR, Host lab, Accelerators consolidation | Total 2026-2031",26.0,26.0,-0.0,1.0,PASS,MTP p.28,totals rounded to 1 MCHF; 2032+ years also rounded to 1 MCHF
+C. MTP row total,"HFM, FCC, AWAKE, FAIR, Host lab, Accelerators consolidation | Total 2026-2036",26.0,26.0,-0.0,3.0,PASS,MTP p.28,totals rounded to 1 MCHF; 2032+ years also rounded to 1 MCHF
+C. MTP row total,External contributions to the Neutrino Platform | Total 2026-2031,24.0,24.1,0.1,1.0,PASS,MTP p.28,totals rounded to 1 MCHF; 2032+ years also rounded to 1 MCHF
+C. MTP row total,External contributions to the Neutrino Platform | Total 2026-2036,24.0,24.1,0.1,3.0,PASS,MTP p.28,totals rounded to 1 MCHF; 2032+ years also rounded to 1 MCHF
+C. MTP row total,Personnel paid from third-party accounts | Total 2026-2031,81.0,80.8,-0.2,1.0,PASS,MTP p.28,totals rounded to 1 MCHF; 2032+ years also rounded to 1 MCHF
+C. MTP row total,Personnel paid from third-party accounts | Total 2026-2036,114.0,112.8,-1.2,3.0,PASS,MTP p.28,totals rounded to 1 MCHF; 2032+ years also rounded to 1 MCHF
+C. MTP row total,Internal taxation | Total 2026-2031,231.0,230.6,-0.4,1.0,PASS,MTP p.28,totals rounded to 1 MCHF; 2032+ years also rounded to 1 MCHF
+C. MTP row total,Internal taxation | Total 2026-2036,408.0,408.6,0.6,3.0,PASS,MTP p.28,totals rounded to 1 MCHF; 2032+ years also rounded to 1 MCHF
+C. MTP row total,Knowledge transfer | Total 2026-2031,11.0,11.3,0.3,1.0,PASS,MTP p.28,totals rounded to 1 MCHF; 2032+ years also rounded to 1 MCHF
+C. MTP row total,Knowledge transfer | Total 2026-2036,18.0,16.3,-1.7,3.0,PASS,MTP p.28,totals rounded to 1 MCHF; 2032+ years also rounded to 1 MCHF
+C. MTP row total,Other revenues | Total 2026-2031,281.0,281.3,0.3,1.0,PASS,MTP p.28,totals rounded to 1 MCHF; 2032+ years also rounded to 1 MCHF
+C. MTP row total,Other revenues | Total 2026-2036,458.0,456.3,-1.7,3.0,PASS,MTP p.28,totals rounded to 1 MCHF; 2032+ years also rounded to 1 MCHF
+C. MTP row total,Sales and miscellaneous | Total 2026-2031,180.0,179.7,-0.3,1.0,PASS,MTP p.28,totals rounded to 1 MCHF; 2032+ years also rounded to 1 MCHF
+C. MTP row total,Sales and miscellaneous | Total 2026-2036,317.0,314.7,-2.3,3.0,PASS,MTP p.28,totals rounded to 1 MCHF; 2032+ years also rounded to 1 MCHF
+C. MTP row total,SCOAP3 revenues | Total 2026-2031,18.0,18.2,0.2,1.0,PASS,MTP p.28,totals rounded to 1 MCHF; 2032+ years also rounded to 1 MCHF
+C. MTP row total,SCOAP3 revenues | Total 2026-2036,18.0,18.2,0.2,3.0,PASS,MTP p.28,totals rounded to 1 MCHF; 2032+ years also rounded to 1 MCHF
+C. MTP row total,CERN openlab revenues | Total 2026-2031,2.0,1.9,-0.1,1.0,PASS,MTP p.28,totals rounded to 1 MCHF; 2032+ years also rounded to 1 MCHF
+C. MTP row total,CERN openlab revenues | Total 2026-2036,2.0,1.9,-0.1,3.0,PASS,MTP p.28,totals rounded to 1 MCHF; 2032+ years also rounded to 1 MCHF
+C. MTP row total,Donations | Total 2026-2031,30.0,29.8,-0.2,1.0,PASS,MTP p.28,totals rounded to 1 MCHF; 2032+ years also rounded to 1 MCHF
+C. MTP row total,Donations | Total 2026-2036,30.0,29.8,-0.2,3.0,PASS,MTP p.28,totals rounded to 1 MCHF; 2032+ years also rounded to 1 MCHF
+C. MTP row total,Financial revenues | Total 2026-2031,9.0,9.0,0.0,1.0,PASS,MTP p.28,totals rounded to 1 MCHF; 2032+ years also rounded to 1 MCHF
+C. MTP row total,Financial revenues | Total 2026-2036,14.0,14.0,0.0,3.0,PASS,MTP p.28,totals rounded to 1 MCHF; 2032+ years also rounded to 1 MCHF
+C. MTP row total,In-kind (theoretical interest on FIPOI loan) | Total 2026-2031,7.0,6.7,-0.3,1.0,PASS,MTP p.28,totals rounded to 1 MCHF; 2032+ years also rounded to 1 MCHF
+C. MTP row total,In-kind (theoretical interest on FIPOI loan) | Total 2026-2036,11.0,11.7,0.7,3.0,PASS,MTP p.28,totals rounded to 1 MCHF; 2032+ years also rounded to 1 MCHF
+C. MTP row total,Housing fund | Total 2026-2031,36.0,36.0,0.0,1.0,PASS,MTP p.28,totals rounded to 1 MCHF; 2032+ years also rounded to 1 MCHF
+C. MTP row total,Housing fund | Total 2026-2036,66.0,66.0,0.0,3.0,PASS,MTP p.28,totals rounded to 1 MCHF; 2032+ years also rounded to 1 MCHF
+C. MTP row total,Expenses | Total 2026-2031,8249.0,8248.8,-0.2,1.0,PASS,MTP p.32,totals rounded to 1 MCHF; 2032+ years also rounded to 1 MCHF
+C. MTP row total,Expenses | Total 2026-2036,14006.0,14004.8,-1.2,3.0,PASS,MTP p.32,totals rounded to 1 MCHF; 2032+ years also rounded to 1 MCHF
+C. MTP row total,Running of scientific programmes and support | Total 2026-2031,6723.0,6722.6,-0.4,1.0,PASS,MTP p.32,totals rounded to 1 MCHF; 2032+ years also rounded to 1 MCHF
+C. MTP row total,Running of scientific programmes and support | Total 2026-2036,12018.0,12017.6,-0.4,3.0,PASS,MTP p.32,totals rounded to 1 MCHF; 2032+ years also rounded to 1 MCHF
+C. MTP row total,Scientific programmes | Total 2026-2031,3160.0,3159.9,-0.1,1.0,PASS,MTP p.32,totals rounded to 1 MCHF; 2032+ years also rounded to 1 MCHF
+C. MTP row total,Scientific programmes | Total 2026-2036,5622.0,5620.9,-1.1,3.0,PASS,MTP p.32,totals rounded to 1 MCHF; 2032+ years also rounded to 1 MCHF
+C. MTP row total,Accelerator programme | Total 2026-2031,2036.0,2036.2,0.2,1.0,PASS,MTP p.32,totals rounded to 1 MCHF; 2032+ years also rounded to 1 MCHF
+C. MTP row total,Accelerator programme | Total 2026-2036,3601.0,3601.2,0.2,3.0,PASS,MTP p.32,totals rounded to 1 MCHF; 2032+ years also rounded to 1 MCHF
+C. MTP row total,Experiments and research programme | Total 2026-2031,1124.0,1123.7,-0.3,1.0,PASS,MTP p.32,totals rounded to 1 MCHF; 2032+ years also rounded to 1 MCHF
+C. MTP row total,Experiments and research programme | Total 2026-2036,2021.0,2019.7,-1.3,3.0,PASS,MTP p.32,totals rounded to 1 MCHF; 2032+ years also rounded to 1 MCHF
+C. MTP row total,Infrastructure and services | Total 2026-2031,3563.0,3562.6,-0.4,1.0,PASS,MTP p.32,totals rounded to 1 MCHF; 2032+ years also rounded to 1 MCHF
+C. MTP row total,Infrastructure and services | Total 2026-2036,6396.0,6396.6,0.6,3.0,PASS,MTP p.32,totals rounded to 1 MCHF; 2032+ years also rounded to 1 MCHF
+C. MTP row total,General infrastructure and services | Total 2026-2031,1716.0,1716.3,0.3,1.0,PASS,MTP p.32,totals rounded to 1 MCHF; 2032+ years also rounded to 1 MCHF
+C. MTP row total,General infrastructure and services | Total 2026-2036,3007.0,3006.3,-0.7,3.0,PASS,MTP p.32,totals rounded to 1 MCHF; 2032+ years also rounded to 1 MCHF
+C. MTP row total,Site facilities | Total 2026-2031,553.0,552.7,-0.3,1.0,PASS,MTP p.32,totals rounded to 1 MCHF; 2032+ years also rounded to 1 MCHF
+C. MTP row total,Site facilities | Total 2026-2036,971.0,971.7,0.7,3.0,PASS,MTP p.32,totals rounded to 1 MCHF; 2032+ years also rounded to 1 MCHF
+C. MTP row total,Centralised expenses | Total 2026-2031,1293.0,1293.5,0.5,1.0,PASS,MTP p.32,totals rounded to 1 MCHF; 2032+ years also rounded to 1 MCHF
+C. MTP row total,Centralised expenses | Total 2026-2036,2418.0,2417.5,-0.5,3.0,PASS,MTP p.32,totals rounded to 1 MCHF; 2032+ years also rounded to 1 MCHF
+C. MTP row total,Centralised personnel expenses | Total 2026-2031,232.0,231.4,-0.6,1.0,PASS,MTP p.32,totals rounded to 1 MCHF; 2032+ years also rounded to 1 MCHF
+C. MTP row total,Centralised personnel expenses | Total 2026-2036,423.0,421.4,-1.6,3.0,PASS,MTP p.32,totals rounded to 1 MCHF; 2032+ years also rounded to 1 MCHF
+C. MTP row total,Internal taxation | Total 2026-2031,231.0,230.6,-0.4,1.0,PASS,MTP p.32,totals rounded to 1 MCHF; 2032+ years also rounded to 1 MCHF
+C. MTP row total,Internal taxation | Total 2026-2036,408.0,408.6,0.6,3.0,PASS,MTP p.32,totals rounded to 1 MCHF; 2032+ years also rounded to 1 MCHF
+C. MTP row total,"Internal mobility, personnel paid from third-party accounts | Total 2026-2031",85.0,84.7,-0.3,1.0,PASS,MTP p.32,totals rounded to 1 MCHF; 2032+ years also rounded to 1 MCHF
+C. MTP row total,"Internal mobility, personnel paid from third-party accounts | Total 2026-2036",120.0,120.7,0.7,3.0,PASS,MTP p.32,totals rounded to 1 MCHF; 2032+ years also rounded to 1 MCHF
+C. MTP row total,"Energy, water, helium and nitrogen, insurance, postal, misc. | Total 2026-2031",732.0,732.2,0.2,1.0,PASS,MTP p.32,totals rounded to 1 MCHF; 2032+ years also rounded to 1 MCHF
+C. MTP row total,"Energy, water, helium and nitrogen, insurance, postal, misc. | Total 2026-2036",1442.0,1442.2,0.2,3.0,PASS,MTP p.32,totals rounded to 1 MCHF; 2032+ years also rounded to 1 MCHF
+C. MTP row total,"Interest, bank and financial expenses, in-kind | Total 2026-2031",14.0,14.4,0.4,1.0,PASS,MTP p.32,totals rounded to 1 MCHF; 2032+ years also rounded to 1 MCHF
+C. MTP row total,"Interest, bank and financial expenses, in-kind | Total 2026-2036",24.0,24.4,0.4,3.0,PASS,MTP p.32,totals rounded to 1 MCHF; 2032+ years also rounded to 1 MCHF
+C. MTP row total,Scientific projects | Total 2026-2031,1526.0,1526.3,0.3,1.0,PASS,MTP p.32,totals rounded to 1 MCHF; 2032+ years also rounded to 1 MCHF
+C. MTP row total,Scientific projects | Total 2026-2036,1988.0,1988.3,0.3,3.0,PASS,MTP p.32,totals rounded to 1 MCHF; 2032+ years also rounded to 1 MCHF
+C. MTP row total,LHC upgrades | Total 2026-2031,677.0,677.5,0.5,1.0,PASS,MTP p.32,totals rounded to 1 MCHF; 2032+ years also rounded to 1 MCHF
+C. MTP row total,LHC upgrades | Total 2026-2036,727.0,728.5,1.5,3.0,PASS,MTP p.32,totals rounded to 1 MCHF; 2032+ years also rounded to 1 MCHF
+C. MTP row total,HL-LHC upgrade | Total 2026-2031,411.0,410.9,-0.1,1.0,PASS,MTP p.32,totals rounded to 1 MCHF; 2032+ years also rounded to 1 MCHF
+C. MTP row total,HL-LHC upgrade | Total 2026-2036,411.0,410.9,-0.1,3.0,PASS,MTP p.32,totals rounded to 1 MCHF; 2032+ years also rounded to 1 MCHF
+C. MTP row total,LHC detector upgrades (Phase 1) and consolidation | Total 2026-2031,16.0,15.6,-0.4,1.0,PASS,MTP p.32,totals rounded to 1 MCHF; 2032+ years also rounded to 1 MCHF
+C. MTP row total,LHC detector upgrades (Phase 1) and consolidation | Total 2026-2036,18.0,17.6,-0.4,3.0,PASS,MTP p.32,totals rounded to 1 MCHF; 2032+ years also rounded to 1 MCHF
+C. MTP row total,LHC detector upgrades (Phase 2) and R&D | Total 2026-2031,251.0,250.9,-0.1,1.0,PASS,MTP p.32,totals rounded to 1 MCHF; 2032+ years also rounded to 1 MCHF
+C. MTP row total,LHC detector upgrades (Phase 2) and R&D | Total 2026-2036,298.0,299.9,1.9,3.0,PASS,MTP p.32,totals rounded to 1 MCHF; 2032+ years also rounded to 1 MCHF
+C. MTP row total,Future colliders studies | Total 2026-2031,278.0,277.5,-0.5,1.0,PASS,MTP p.32,totals rounded to 1 MCHF; 2032+ years also rounded to 1 MCHF
+C. MTP row total,Future colliders studies | Total 2026-2036,432.0,432.5,0.5,3.0,PASS,MTP p.32,totals rounded to 1 MCHF; 2032+ years also rounded to 1 MCHF
+C. MTP row total,Future Circular Collider | Total 2026-2031,126.0,125.6,-0.4,1.0,PASS,MTP p.32,totals rounded to 1 MCHF; 2032+ years also rounded to 1 MCHF
+C. MTP row total,Future Circular Collider | Total 2026-2036,126.0,125.6,-0.4,3.0,PASS,MTP p.32,totals rounded to 1 MCHF; 2032+ years also rounded to 1 MCHF
+C. MTP row total,"LEP3, Linear Collider, Muon Collider | Total 2026-2031",13.0,12.7,-0.3,1.0,PASS,MTP p.32,totals rounded to 1 MCHF; 2032+ years also rounded to 1 MCHF
+C. MTP row total,"LEP3, Linear Collider, Muon Collider | Total 2026-2036",13.0,12.7,-0.3,3.0,PASS,MTP p.32,totals rounded to 1 MCHF; 2032+ years also rounded to 1 MCHF
+C. MTP row total,High-energy frontier | Total 2026-2031,139.0,139.2,0.2,1.0,PASS,MTP p.32,totals rounded to 1 MCHF; 2032+ years also rounded to 1 MCHF
+C. MTP row total,High-energy frontier | Total 2026-2036,294.0,294.2,0.2,3.0,PASS,MTP p.32,totals rounded to 1 MCHF; 2032+ years also rounded to 1 MCHF
+C. MTP row total,Accelerator technologies and R&D | Total 2026-2031,229.0,228.8,-0.2,1.0,PASS,MTP p.32,totals rounded to 1 MCHF; 2032+ years also rounded to 1 MCHF
+C. MTP row total,Accelerator technologies and R&D | Total 2026-2036,338.0,338.8,0.8,3.0,PASS,MTP p.32,totals rounded to 1 MCHF; 2032+ years also rounded to 1 MCHF
+C. MTP row total,R&D for future detectors | Total 2026-2031,45.0,45.4,0.4,1.0,PASS,MTP p.32,totals rounded to 1 MCHF; 2032+ years also rounded to 1 MCHF
+C. MTP row total,R&D for future detectors | Total 2026-2036,61.0,61.4,0.4,3.0,PASS,MTP p.32,totals rounded to 1 MCHF; 2032+ years also rounded to 1 MCHF
+C. MTP row total,Scientific diversity projects | Total 2026-2031,297.0,297.3,0.3,1.0,PASS,MTP p.32,totals rounded to 1 MCHF; 2032+ years also rounded to 1 MCHF
+C. MTP row total,Scientific diversity projects | Total 2026-2036,429.0,428.3,-0.7,3.0,PASS,MTP p.32,totals rounded to 1 MCHF; 2032+ years also rounded to 1 MCHF
+C. MTP row total,Neutrino Platform | Total 2026-2031,117.0,117.1,0.1,1.0,PASS,MTP p.32,totals rounded to 1 MCHF; 2032+ years also rounded to 1 MCHF
+C. MTP row total,Neutrino Platform | Total 2026-2036,139.0,138.1,-0.9,3.0,PASS,MTP p.32,totals rounded to 1 MCHF; 2032+ years also rounded to 1 MCHF
+C. MTP row total,Physics Beyond Colliders | Total 2026-2031,17.0,16.8,-0.2,1.0,PASS,MTP p.32,totals rounded to 1 MCHF; 2032+ years also rounded to 1 MCHF
+C. MTP row total,Physics Beyond Colliders | Total 2026-2036,46.0,46.8,0.8,3.0,PASS,MTP p.32,totals rounded to 1 MCHF; 2032+ years also rounded to 1 MCHF
+C. MTP row total,High-Intensity ECN3 | Total 2026-2031,51.0,50.5,-0.5,1.0,PASS,MTP p.32,totals rounded to 1 MCHF; 2032+ years also rounded to 1 MCHF
+C. MTP row total,High-Intensity ECN3 | Total 2026-2036,63.0,63.5,0.5,3.0,PASS,MTP p.32,totals rounded to 1 MCHF; 2032+ years also rounded to 1 MCHF
+C. MTP row total,SHiP | Total 2026-2031,7.0,7.3,0.3,1.0,PASS,MTP p.32,totals rounded to 1 MCHF; 2032+ years also rounded to 1 MCHF
+C. MTP row total,SHiP | Total 2026-2036,10.0,10.3,0.3,3.0,PASS,MTP p.32,totals rounded to 1 MCHF; 2032+ years also rounded to 1 MCHF
+C. MTP row total,"Computing R&D, support for external facilities | Total 2026-2031",82.0,81.7,-0.3,1.0,PASS,MTP p.32,totals rounded to 1 MCHF; 2032+ years also rounded to 1 MCHF
+C. MTP row total,"Computing R&D, support for external facilities | Total 2026-2036",122.0,121.7,-0.3,3.0,PASS,MTP p.32,totals rounded to 1 MCHF; 2032+ years also rounded to 1 MCHF
+C. MTP row total,Artificial Intelligence Initiative | Total 2026-2031,24.0,24.1,0.1,1.0,PASS,MTP p.32,totals rounded to 1 MCHF; 2032+ years also rounded to 1 MCHF
+C. MTP row total,Artificial Intelligence Initiative | Total 2026-2036,49.0,49.1,0.1,3.0,PASS,MTP p.32,totals rounded to 1 MCHF; 2032+ years also rounded to 1 MCHF
+D. Balance (MTP),2026: revenues - expenses = annual balance,-94.8,-94.8,0.0,0.1,PASS,"MTP p.28, p.32",
+D. Balance (MTP),2026: annual balance + pension recapitalisation = allocated to deficit,-154.8,-154.8,0.0,0.1,PASS,MTP p.32,
+D. Balance (MTP),2026: previous cumulative + allocated = cumulative,-375.3,-375.2,0.1,0.1,PASS,MTP p.32,
+D. Balance (MTP),2027: revenues - expenses = annual balance,-111.1,-111.1,0.0,0.1,PASS,"MTP p.28, p.32",
+D. Balance (MTP),2027: annual balance + pension recapitalisation = allocated to deficit,-171.1,-171.1,0.0,0.1,PASS,MTP p.32,
+D. Balance (MTP),2027: previous cumulative + allocated = cumulative,-546.3,-546.4,-0.1,0.1,PASS,MTP p.32,
+D. Balance (MTP),2028: revenues - expenses = annual balance,-1.9,-1.9,-0.0,0.1,PASS,"MTP p.28, p.32",
+D. Balance (MTP),2028: annual balance + pension recapitalisation = allocated to deficit,-61.9,-61.9,0.0,0.1,PASS,MTP p.32,
+D. Balance (MTP),2028: previous cumulative + allocated = cumulative,-608.2,-608.2,0.0,0.1,PASS,MTP p.32,
+D. Balance (MTP),2029: revenues - expenses = annual balance,70.6,70.6,-0.0,0.1,PASS,"MTP p.28, p.32",
+D. Balance (MTP),2029: annual balance + pension recapitalisation = allocated to deficit,10.6,10.6,-0.0,0.1,PASS,MTP p.32,
+D. Balance (MTP),2029: previous cumulative + allocated = cumulative,-597.6,-597.6,0.0,0.1,PASS,MTP p.32,
+D. Balance (MTP),2030: revenues - expenses = annual balance,152.9,152.8,-0.1,0.1,PASS,"MTP p.28, p.32",
+D. Balance (MTP),2030: annual balance + pension recapitalisation = allocated to deficit,92.9,92.9,0.0,0.1,PASS,MTP p.32,
+D. Balance (MTP),2030: previous cumulative + allocated = cumulative,-504.7,-504.7,-0.0,0.1,PASS,MTP p.32,
+D. Balance (MTP),2031: revenues - expenses = annual balance,159.8,159.8,-0.0,0.1,PASS,"MTP p.28, p.32",
+D. Balance (MTP),2031: annual balance + pension recapitalisation = allocated to deficit,99.8,99.8,0.0,0.1,PASS,MTP p.32,
+D. Balance (MTP),2031: previous cumulative + allocated = cumulative,-404.9,-404.9,0.0,0.1,PASS,MTP p.32,
+D. Balance (MTP),2032: revenues - expenses = annual balance,181.0,181.0,0.0,1.5,PASS,"MTP p.28, p.32",
+D. Balance (MTP),2032: annual balance + pension recapitalisation = allocated to deficit,121.0,121.0,0.0,1.5,PASS,MTP p.32,
+D. Balance (MTP),2032: previous cumulative + allocated = cumulative,-284.0,-283.9,0.1,1.5,PASS,MTP p.32,
+D. Balance (MTP),2033: revenues - expenses = annual balance,195.0,195.0,0.0,1.5,PASS,"MTP p.28, p.32",
+D. Balance (MTP),2033: annual balance + pension recapitalisation = allocated to deficit,135.0,135.0,0.0,1.5,PASS,MTP p.32,
+D. Balance (MTP),2033: previous cumulative + allocated = cumulative,-150.0,-149.0,1.0,1.5,PASS,MTP p.32,
+D. Balance (MTP),2034: revenues - expenses = annual balance,256.0,257.0,1.0,1.5,PASS,"MTP p.28, p.32",
+D. Balance (MTP),2034: annual balance + pension recapitalisation = allocated to deficit,196.0,196.0,0.0,1.5,PASS,MTP p.32,
+D. Balance (MTP),2034: previous cumulative + allocated = cumulative,47.0,46.0,-1.0,1.5,PASS,MTP p.32,
+D. Balance (MTP),2035: revenues - expenses = annual balance,230.0,229.0,-1.0,1.5,PASS,"MTP p.28, p.32",
+D. Balance (MTP),2035: annual balance + pension recapitalisation = allocated to deficit,170.0,170.0,0.0,1.5,PASS,MTP p.32,
+D. Balance (MTP),2035: previous cumulative + allocated = cumulative,216.0,217.0,1.0,1.5,PASS,MTP p.32,
+D. Balance (MTP),2036: revenues - expenses = annual balance,216.0,216.0,0.0,1.5,PASS,"MTP p.28, p.32",
+D. Balance (MTP),2036: annual balance + pension recapitalisation = allocated to deficit,156.0,156.0,0.0,1.5,PASS,MTP p.32,
+D. Balance (MTP),2036: previous cumulative + allocated = cumulative,372.0,372.0,0.0,1.5,PASS,MTP p.32,
+D. Balance (APR 2025),Final Budget: revenues - expenses = annual balance,-61.0,-61.0,0.0,0.1,PASS,"APR p.24, p.27",
+D. Balance (APR 2025),Final Budget: annual balance + pension = allocated,-121.0,-121.0,0.0,0.1,PASS,APR p.27,
+D. Balance (APR 2025),Final Budget: -200.3 (end-2024) + allocated = cumulative,-321.4,-321.3,0.1,0.1,PASS,APR p.27,
+D. Balance (APR 2025),Revised Budget: revenues - expenses = annual balance,-36.5,-36.5,0.0,0.1,PASS,"APR p.24, p.27",
+D. Balance (APR 2025),Revised Budget: annual balance + pension = allocated,-96.5,-96.5,0.0,0.1,PASS,APR p.27,
+D. Balance (APR 2025),Revised Budget: -200.3 (end-2024) + allocated = cumulative,-296.9,-296.8,0.1,0.1,PASS,APR p.27,
+D. Balance (APR 2025),Out-Turn: revenues - expenses = annual balance,39.9,39.9,-0.0,0.1,PASS,"APR p.24, p.27",
+D. Balance (APR 2025),Out-Turn: annual balance + pension = allocated,-20.1,-20.1,0.0,0.1,PASS,APR p.27,
+D. Balance (APR 2025),Out-Turn: -200.3 (end-2024) + allocated = cumulative,-220.4,-220.4,0.0,0.1,PASS,APR p.27,
+D. Balance (FB26),Probable (FB26): revenues - expenses = annual balance,18.3,18.3,-0.0,0.1,PASS,"FB26 p.10, p.14",
+D. Balance (FB26),Probable (FB26): annual balance + pension = allocated,-41.8,-41.7,0.1,0.1,PASS,FB26 p.14,
+D. Balance (FB26),Final Budget: revenues - expenses = annual balance,-81.8,-81.8,0.0,0.1,PASS,"FB26 p.10, p.14",
+D. Balance (FB26),Final Budget: annual balance + pension = allocated,-141.8,-141.8,0.0,0.1,PASS,FB26 p.14,
+D. Balance (FB26),-200.3 (end-2024) + 2025 allocated = end-2025 cumulative,-242.1,-242.1,-0.0,0.1,PASS,FB26 p.14,
+D. Balance (FB26),end-2025 cumulative + 2026 allocated = end-2026 cumulative,-383.9,-383.9,0.0,0.1,PASS,FB26 p.14,
+E. APR variance (programme),Accelerator programme (p.27): out-turn - revised = published variance,-23.8,-23.8,-0.0,0.15,PASS,APR p.27,
+E. APR variance % (programme),Accelerator programme (p.27): variance / revised = published %,-7.3,-7.245,0.055,0.13,PASS,APR p.27,CERN computes % on unrounded figures; tolerance = rounding of the variance / revised budget
+E. APR variance (programme),Accelerator technologies and R&D (p.27): out-turn - revised = published variance,-9.1,-9.1,-0.0,0.15,PASS,APR p.27,
+E. APR variance % (programme),Accelerator technologies and R&D (p.27): variance / revised = published %,-18.4,-18.347,0.053,0.302,PASS,APR p.27,CERN computes % on unrounded figures; tolerance = rounding of the variance / revised budget
+E. APR variance (programme),Additional contributions (p.24): out-turn - revised = published variance,-10.5,-10.5,-0.0,0.15,PASS,APR p.24,
+E. APR variance % (programme),Additional contributions (p.24): variance / revised = published %,-63.4,-63.253,0.147,0.702,PASS,APR p.24,CERN computes % on unrounded figures; tolerance = rounding of the variance / revised budget
+E. APR variance (programme),Annual balance (p.27): out-turn - revised = published variance,76.4,76.4,0.0,0.15,PASS,APR p.27,
+E. APR variance (programme),Annual balance allocated to budget deficit (p.27): out-turn - revised = published variance,76.4,76.4,0.0,0.15,PASS,APR p.27,
+E. APR variance (programme),Associate Member States' contributions (p.24): out-turn - revised = published variance,-1.6,-1.5,0.1,0.15,PASS,APR p.24,
+E. APR variance % (programme),Associate Member States' contributions (p.24): variance / revised = published %,-3.7,-3.538,0.162,0.336,PASS,APR p.24,CERN computes % on unrounded figures; tolerance = rounding of the variance / revised budget
+E. APR variance (programme),CERN openlab revenues (p.24): out-turn - revised = published variance,0.3,0.3,0.0,0.15,PASS,APR p.24,
+E. APR variance % (programme),CERN openlab revenues (p.24): variance / revised = published %,20.1,21.429,1.329,7.243,PASS,APR p.24,CERN computes % on unrounded figures; tolerance = rounding of the variance / revised budget
+E. APR variance (programme),Candidates' for Accession contributions (p.24): out-turn - revised = published variance,-4.6,-4.6,0.0,0.15,PASS,APR p.24,
+E. APR variance % (programme),Candidates' for Accession contributions (p.24): variance / revised = published %,-100.0,-100.0,0.0,2.274,PASS,APR p.24,CERN computes % on unrounded figures; tolerance = rounding of the variance / revised budget
+E. APR variance (programme),Centralised expenses (p.27): out-turn - revised = published variance,7.0,7.0,0.0,0.15,PASS,APR p.27,
+E. APR variance % (programme),Centralised expenses (p.27): variance / revised = published %,3.1,3.115,0.015,0.145,PASS,APR p.27,CERN computes % on unrounded figures; tolerance = rounding of the variance / revised budget
+E. APR variance (programme),Centralised personnel expenses (p.27): out-turn - revised = published variance,4.0,3.9,-0.1,0.15,PASS,APR p.27,
+E. APR variance % (programme),Centralised personnel expenses (p.27): variance / revised = published %,10.2,10.026,-0.174,0.357,PASS,APR p.27,CERN computes % on unrounded figures; tolerance = rounding of the variance / revised budget
+E. APR variance (programme),"Computing R&D, support for external facilities (p.27): out-turn - revised = published variance",-4.4,-4.5,-0.1,0.15,PASS,APR p.27,
+E. APR variance % (programme),"Computing R&D, support for external facilities (p.27): variance / revised = published %",-19.4,-19.737,-0.337,0.539,PASS,APR p.27,CERN computes % on unrounded figures; tolerance = rounding of the variance / revised budget
+E. APR variance (programme),Cumulative budget balance (31 Dec) (p.27): out-turn - revised = published variance,76.4,76.5,0.1,0.15,PASS,APR p.27,
+E. APR variance (programme),Donations (p.24): out-turn - revised = published variance,-0.5,-0.5,0.0,0.15,PASS,APR p.24,
+E. APR variance % (programme),Donations (p.24): variance / revised = published %,-3.6,-3.472,0.128,0.794,PASS,APR p.24,CERN computes % on unrounded figures; tolerance = rounding of the variance / revised budget
+E. APR variance (programme),EU contributions (p.24): out-turn - revised = published variance,-0.3,-0.3,-0.0,0.15,PASS,APR p.24,
+E. APR variance % (programme),EU contributions (p.24): variance / revised = published %,-3.0,-2.885,0.115,1.062,PASS,APR p.24,CERN computes % on unrounded figures; tolerance = rounding of the variance / revised budget
+E. APR variance (programme),"Energy, water, helium and nitrogen, insurance, postal, misc. (p.27): out-turn - revised = published variance",-4.9,-4.9,0.0,0.15,PASS,APR p.27,
+E. APR variance % (programme),"Energy, water, helium and nitrogen, insurance, postal, misc. (p.27): variance / revised = published %",-3.9,-3.948,-0.048,0.181,PASS,APR p.27,CERN computes % on unrounded figures; tolerance = rounding of the variance / revised budget
+E. APR variance (programme),Expenses (p.27): out-turn - revised = published variance,-83.4,-83.4,0.0,0.15,PASS,APR p.27,
+E. APR variance % (programme),Expenses (p.27): variance / revised = published %,-5.6,-5.628,-0.028,0.107,PASS,APR p.27,CERN computes % on unrounded figures; tolerance = rounding of the variance / revised budget
+E. APR variance (programme),Experiments and research programme (p.27): out-turn - revised = published variance,-12.8,-12.8,0.0,0.15,PASS,APR p.27,
+E. APR variance % (programme),Experiments and research programme (p.27): variance / revised = published %,-6.8,-6.86,-0.06,0.154,PASS,APR p.27,CERN computes % on unrounded figures; tolerance = rounding of the variance / revised budget
+E. APR variance (programme),External contributions to the Neutrino Platform (p.24): out-turn - revised = published variance,-0.8,-0.9,-0.1,0.15,PASS,APR p.24,
+E. APR variance % (programme),External contributions to the Neutrino Platform (p.24): variance / revised = published %,-32.6,-34.615,-2.015,3.946,PASS,APR p.24,CERN computes % on unrounded figures; tolerance = rounding of the variance / revised budget
+E. APR variance (programme),Financial revenues (p.24): out-turn - revised = published variance,2.1,2.1,-0.0,0.15,PASS,APR p.24,
+E. APR variance % (programme),Financial revenues (p.24): variance / revised = published %,33.0,32.308,-0.692,1.638,PASS,APR p.24,CERN computes % on unrounded figures; tolerance = rounding of the variance / revised budget
+E. APR variance (programme),Future Circular Collider (p.27): out-turn - revised = published variance,-7.0,-7.1,-0.1,0.15,PASS,APR p.27,
+E. APR variance % (programme),Future Circular Collider (p.27): variance / revised = published %,-14.0,-14.115,-0.115,0.299,PASS,APR p.27,CERN computes % on unrounded figures; tolerance = rounding of the variance / revised budget
+E. APR variance (programme),Future colliders studies (p.27): out-turn - revised = published variance,-8.5,-8.5,0.0,0.15,PASS,APR p.27,
+E. APR variance % (programme),Future colliders studies (p.27): variance / revised = published %,-14.8,-14.783,0.017,0.274,PASS,APR p.27,CERN computes % on unrounded figures; tolerance = rounding of the variance / revised budget
+E. APR variance (programme),General infrastructure and services (p.27): out-turn - revised = published variance,-9.9,-9.9,0.0,0.15,PASS,APR p.27,
+E. APR variance % (programme),General infrastructure and services (p.27): variance / revised = published %,-3.5,-3.465,0.035,0.135,PASS,APR p.27,CERN computes % on unrounded figures; tolerance = rounding of the variance / revised budget
+E. APR variance (programme),"HFM, FCC, AWAKE, FAIR, Host lab, Accelerators consolidation (p.24): out-turn - revised = published variance",-9.7,-9.7,0.0,0.15,PASS,APR p.24,
+E. APR variance % (programme),"HFM, FCC, AWAKE, FAIR, Host lab, Accelerators consolidation (p.24): variance / revised = published %",-69.0,-68.794,0.206,0.809,PASS,APR p.24,CERN computes % on unrounded figures; tolerance = rounding of the variance / revised budget
+E. APR variance (programme),HL-LHC upgrade (p.27): out-turn - revised = published variance,-10.5,-10.5,0.0,0.15,PASS,APR p.27,
+E. APR variance % (programme),HL-LHC upgrade (p.27): variance / revised = published %,-8.0,-8.052,-0.052,0.177,PASS,APR p.27,CERN computes % on unrounded figures; tolerance = rounding of the variance / revised budget
+E. APR variance (programme),High-Intensity ECN3 (p.27): out-turn - revised = published variance,0.1,0.1,0.0,0.15,PASS,APR p.27,
+E. APR variance % (programme),High-Intensity ECN3 (p.27): variance / revised = published %,2.8,2.083,-0.717,2.183,PASS,APR p.27,CERN computes % on unrounded figures; tolerance = rounding of the variance / revised budget
+E. APR variance (programme),Housing fund (p.24): out-turn - revised = published variance,0.1,0.1,-0.0,0.15,PASS,APR p.24,
+E. APR variance % (programme),Housing fund (p.24): variance / revised = published %,1.7,1.667,-0.033,1.767,PASS,APR p.24,CERN computes % on unrounded figures; tolerance = rounding of the variance / revised budget
+E. APR variance (programme),In-kind (theoretical interest on FIPOI loan) (p.24): out-turn - revised = published variance,0.0,0.0,0.0,0.15,PASS,APR p.24,
+E. APR variance % (programme),In-kind (theoretical interest on FIPOI loan) (p.24): variance / revised = published %,0.1,0.0,-0.1,7.792,PASS,APR p.24,CERN computes % on unrounded figures; tolerance = rounding of the variance / revised budget
+E. APR variance (programme),Infrastructure and services (p.27): out-turn - revised = published variance,-12.0,-12.0,0.0,0.15,PASS,APR p.27,
+E. APR variance % (programme),Infrastructure and services (p.27): variance / revised = published %,-2.0,-1.984,0.016,0.117,PASS,APR p.27,CERN computes % on unrounded figures; tolerance = rounding of the variance / revised budget
+E. APR variance (programme),"Interest, bank and financial expenses, in-kind (p.27): out-turn - revised = published variance",4.3,4.3,0.0,0.15,PASS,APR p.27,
+E. APR variance % (programme),"Interest, bank and financial expenses, in-kind (p.27): variance / revised = published %",156.7,159.259,2.559,3.804,PASS,APR p.27,CERN computes % on unrounded figures; tolerance = rounding of the variance / revised budget
+E. APR variance (programme),"Internal mobility, personnel paid from third-party accounts (p.27): out-turn - revised = published variance",3.5,3.5,0.0,0.15,PASS,APR p.27,
+E. APR variance % (programme),"Internal mobility, personnel paid from third-party accounts (p.27): variance / revised = published %",16.6,16.588,-0.012,0.574,PASS,APR p.27,CERN computes % on unrounded figures; tolerance = rounding of the variance / revised budget
+E. APR variance (programme),Internal taxation (p.24): out-turn - revised = published variance,0.2,0.2,0.0,0.15,PASS,APR p.24,
+E. APR variance % (programme),Internal taxation (p.24): variance / revised = published %,0.5,0.528,0.028,0.364,PASS,APR p.24,CERN computes % on unrounded figures; tolerance = rounding of the variance / revised budget
+E. APR variance (programme),Internal taxation (p.27): out-turn - revised = published variance,0.2,0.2,0.0,0.15,PASS,APR p.27,
+E. APR variance % (programme),Internal taxation (p.27): variance / revised = published %,0.5,0.528,0.028,0.364,PASS,APR p.27,CERN computes % on unrounded figures; tolerance = rounding of the variance / revised budget
+E. APR variance (programme),Knowledge transfer (p.24): out-turn - revised = published variance,0.8,0.8,-0.0,0.15,PASS,APR p.24,
+E. APR variance % (programme),Knowledge transfer (p.24): variance / revised = published %,26.0,25.0,-1.0,3.225,PASS,APR p.24,CERN computes % on unrounded figures; tolerance = rounding of the variance / revised budget
+E. APR variance (programme),LHC detector upgrades (Phase 1) and consolidation (p.27): out-turn - revised = published variance,-0.8,-0.8,0.0,0.15,PASS,APR p.27,
+E. APR variance % (programme),LHC detector upgrades (Phase 1) and consolidation (p.27): variance / revised = published %,-38.2,-38.095,0.105,4.862,PASS,APR p.27,CERN computes % on unrounded figures; tolerance = rounding of the variance / revised budget
+E. APR variance (programme),LHC detector upgrades (Phase 2) and R&D (p.27): out-turn - revised = published variance,-1.4,-1.4,-0.0,0.15,PASS,APR p.27,
+E. APR variance % (programme),LHC detector upgrades (Phase 2) and R&D (p.27): variance / revised = published %,-2.8,-2.734,0.066,0.295,PASS,APR p.27,CERN computes % on unrounded figures; tolerance = rounding of the variance / revised budget
+E. APR variance (programme),LHC upgrades (p.27): out-turn - revised = published variance,-12.7,-12.7,0.0,0.15,PASS,APR p.27,
+E. APR variance % (programme),LHC upgrades (p.27): variance / revised = published %,-6.9,-6.913,-0.013,0.154,PASS,APR p.27,CERN computes % on unrounded figures; tolerance = rounding of the variance / revised budget
+E. APR variance (programme),Linear collider (p.27): out-turn - revised = published variance,-1.1,-1.0,0.1,0.15,PASS,APR p.27,
+E. APR variance % (programme),Linear collider (p.27): variance / revised = published %,-27.3,-25.641,1.659,2.664,PASS,APR p.27,CERN computes % on unrounded figures; tolerance = rounding of the variance / revised budget
+E. APR variance (programme),Member States' contributions (p.24): out-turn - revised = published variance,2.5,2.5,0.0,0.15,PASS,APR p.24,
+E. APR variance % (programme),Member States' contributions (p.24): variance / revised = published %,0.2,0.204,0.004,0.108,PASS,APR p.24,CERN computes % on unrounded figures; tolerance = rounding of the variance / revised budget
+E. APR variance (programme),Muon colliders (p.27): out-turn - revised = published variance,-0.4,-0.4,0.0,0.15,PASS,APR p.27,
+E. APR variance % (programme),Muon colliders (p.27): variance / revised = published %,-12.1,-12.121,-0.021,3.13,PASS,APR p.27,CERN computes % on unrounded figures; tolerance = rounding of the variance / revised budget
+E. APR variance (programme),Neutrino Platform (p.27): out-turn - revised = published variance,-0.3,-0.4,-0.1,0.15,PASS,APR p.27,
+E. APR variance % (programme),Neutrino Platform (p.27): variance / revised = published %,-1.1,-1.333,-0.233,0.433,PASS,APR p.27,CERN computes % on unrounded figures; tolerance = rounding of the variance / revised budget
+E. APR variance (programme),Other revenues (p.24): out-turn - revised = published variance,9.2,9.2,0.0,0.15,PASS,APR p.24,
+E. APR variance % (programme),Other revenues (p.24): variance / revised = published %,12.7,12.76,0.06,0.239,PASS,APR p.24,CERN computes % on unrounded figures; tolerance = rounding of the variance / revised budget
+E. APR variance (programme),Personnel paid from third-party accounts (p.24): out-turn - revised = published variance,-0.1,-0.1,0.0,0.15,PASS,APR p.24,
+E. APR variance % (programme),Personnel paid from third-party accounts (p.24): variance / revised = published %,-0.5,-0.495,0.005,0.595,PASS,APR p.24,CERN computes % on unrounded figures; tolerance = rounding of the variance / revised budget
+E. APR variance (programme),Physics Beyond Colliders (p.27): out-turn - revised = published variance,-0.3,-0.3,-0.0,0.15,PASS,APR p.27,
+E. APR variance % (programme),Physics Beyond Colliders (p.27): variance / revised = published %,-10.2,-9.375,0.825,3.225,PASS,APR p.27,CERN computes % on unrounded figures; tolerance = rounding of the variance / revised budget
+E. APR variance (programme),R&D for future detectors (p.27): out-turn - revised = published variance,0.8,0.8,0.0,0.15,PASS,APR p.27,
+E. APR variance % (programme),R&D for future detectors (p.27): variance / revised = published %,8.3,8.333,0.033,1.142,PASS,APR p.27,CERN computes % on unrounded figures; tolerance = rounding of the variance / revised budget
+E. APR variance (programme),Revenues (p.24): out-turn - revised = published variance,-7.0,-7.0,0.0,0.15,PASS,APR p.24,
+E. APR variance % (programme),Revenues (p.24): variance / revised = published %,-0.5,-0.484,0.016,0.107,PASS,APR p.24,CERN computes % on unrounded figures; tolerance = rounding of the variance / revised budget
+E. APR variance (programme),Running of scientific programmes and support (p.27): out-turn - revised = published variance,-48.6,-48.6,-0.0,0.15,PASS,APR p.27,
+E. APR variance % (programme),Running of scientific programmes and support (p.27): variance / revised = published %,-4.3,-4.34,-0.04,0.109,PASS,APR p.27,CERN computes % on unrounded figures; tolerance = rounding of the variance / revised budget
+E. APR variance (programme),SCOAP3 revenues (p.24): out-turn - revised = published variance,-0.4,-0.4,-0.0,0.15,PASS,APR p.24,
+E. APR variance % (programme),SCOAP3 revenues (p.24): variance / revised = published %,-4.7,-4.396,0.304,1.199,PASS,APR p.24,CERN computes % on unrounded figures; tolerance = rounding of the variance / revised budget
+E. APR variance (programme),SHiP (p.27): out-turn - revised = published variance,-0.3,-0.4,-0.1,0.15,PASS,APR p.27,
+E. APR variance % (programme),SHiP (p.27): variance / revised = published %,-38.6,-44.444,-5.844,11.211,PASS,APR p.27,CERN computes % on unrounded figures; tolerance = rounding of the variance / revised budget
+E. APR variance (programme),Sales and miscellaneous (p.24): out-turn - revised = published variance,7.6,7.6,0.0,0.15,PASS,APR p.24,
+E. APR variance % (programme),Sales and miscellaneous (p.24): variance / revised = published %,22.8,22.754,-0.046,0.399,PASS,APR p.24,CERN computes % on unrounded figures; tolerance = rounding of the variance / revised budget
+E. APR variance (programme),Scientific diversity projects (p.27): out-turn - revised = published variance,-5.3,-5.3,-0.0,0.15,PASS,APR p.27,
+E. APR variance % (programme),Scientific diversity projects (p.27): variance / revised = published %,-8.6,-8.604,-0.004,0.262,PASS,APR p.27,CERN computes % on unrounded figures; tolerance = rounding of the variance / revised budget
+E. APR variance (programme),Scientific programmes (p.27): out-turn - revised = published variance,-36.6,-36.6,-0.0,0.15,PASS,APR p.27,
+E. APR variance % (programme),Scientific programmes (p.27): variance / revised = published %,-7.1,-7.105,-0.005,0.119,PASS,APR p.27,CERN computes % on unrounded figures; tolerance = rounding of the variance / revised budget
+E. APR variance (programme),Scientific projects (p.27): out-turn - revised = published variance,-34.8,-34.8,-0.0,0.15,PASS,APR p.27,
+E. APR variance % (programme),Scientific projects (p.27): variance / revised = published %,-9.6,-9.613,-0.013,0.128,PASS,APR p.27,CERN computes % on unrounded figures; tolerance = rounding of the variance / revised budget
+E. APR variance (programme),Site facilities (p.27): out-turn - revised = published variance,-9.1,-9.1,0.0,0.15,PASS,APR p.27,
+E. APR variance % (programme),Site facilities (p.27): variance / revised = published %,-9.7,-9.65,0.05,0.206,PASS,APR p.27,CERN computes % on unrounded figures; tolerance = rounding of the variance / revised budget
+E. APR variance (programme),Special contributions to HL-LHC (p.24): out-turn - revised = published variance,-6.6,-6.6,0.0,0.15,PASS,APR p.24,
+E. APR variance % (programme),Special contributions to HL-LHC (p.24): variance / revised = published %,-52.2,-51.969,0.231,0.887,PASS,APR p.24,CERN computes % on unrounded figures; tolerance = rounding of the variance / revised budget
+E. APR variance (programme),Special membership contribution from Slovenia (p.24): out-turn - revised = published variance,4.1,4.1,0.0,0.15,PASS,APR p.24,
+E. APR variance (nature),AD (p.43): out-turn - revised = published variance,-0.1,-0.1,0.0,0.15,PASS,APR p.43,
+E. APR variance % (nature),AD (p.43): variance / revised = published %,-7.5,-11.111,-3.611,11.211,PASS,APR p.43,CERN computes % on unrounded figures; tolerance = rounding of the variance / revised budget
+E. APR variance (nature),Accelerators (p.43): out-turn - revised = published variance,1.3,1.3,0.0,0.15,PASS,APR p.43,
+E. APR variance % (nature),Accelerators (p.43): variance / revised = published %,5.8,5.778,-0.022,0.544,PASS,APR p.43,CERN computes % on unrounded figures; tolerance = rounding of the variance / revised budget
+E. APR variance (nature),Allowances (p.40): out-turn - revised = published variance,-1.378,-1.378,-0.0,0.002,PASS,APR p.40,
+E. APR variance % (nature),Allowances (p.40): variance / revised = published %,-1.9,-1.868,0.032,0.101,PASS,APR p.40,CERN computes % on unrounded figures; tolerance = rounding of the variance / revised budget
+E. APR variance (nature),Annual variation - paid leave (p.40): out-turn - revised = published variance,7.08,7.08,0.0,0.002,PASS,APR p.40,
+E. APR variance (nature),Associated Members of the personnel (p.38): out-turn - revised = published variance,1.346,1.346,0.0,0.002,PASS,APR p.38,
+E. APR variance % (nature),Associated Members of the personnel (p.38): variance / revised = published %,3.8,3.815,0.015,0.103,PASS,APR p.38,CERN computes % on unrounded figures; tolerance = rounding of the variance / revised budget
+E. APR variance (nature),Basic salaries (p.40): out-turn - revised = published variance,-4.623,-4.623,0.0,0.002,PASS,APR p.40,
+E. APR variance % (nature),Basic salaries (p.40): variance / revised = published %,-1.2,-1.233,-0.033,0.1,PASS,APR p.40,CERN computes % on unrounded figures; tolerance = rounding of the variance / revised budget
+E. APR variance (nature),Basic salaries (including saved leave) (p.40): out-turn - revised = published variance,-4.973,-4.973,-0.0,0.002,PASS,APR p.40,
+E. APR variance % (nature),Basic salaries (including saved leave) (p.40): variance / revised = published %,-1.3,-1.337,-0.037,0.1,PASS,APR p.40,CERN computes % on unrounded figures; tolerance = rounding of the variance / revised budget
+E. APR variance (nature),CERN Data Center (p.43): out-turn - revised = published variance,-0.6,-0.6,-0.0,0.15,PASS,APR p.43,
+E. APR variance % (nature),CERN Data Center (p.43): variance / revised = published %,-16.1,-15.0,1.1,2.6,PASS,APR p.43,CERN computes % on unrounded figures; tolerance = rounding of the variance / revised budget
+E. APR variance (nature),Centralised personnel budget (p.40): out-turn - revised = published variance,1.182,1.182,0.0,0.002,PASS,APR p.40,
+E. APR variance % (nature),Centralised personnel budget (p.40): variance / revised = published %,1.5,1.539,0.039,0.101,PASS,APR p.40,CERN computes % on unrounded figures; tolerance = rounding of the variance / revised budget
+E. APR variance (nature),Centralised personnel expenses (p.40): out-turn - revised = published variance,0.991,0.991,-0.0,0.002,PASS,APR p.40,
+E. APR variance % (nature),Centralised personnel expenses (p.40): variance / revised = published %,2.5,2.549,0.049,0.103,PASS,APR p.40,CERN computes % on unrounded figures; tolerance = rounding of the variance / revised budget
+E. APR variance (nature),Consultancy (p.38): out-turn - revised = published variance,-2.153,-2.153,-0.0,0.002,PASS,APR p.38,
+E. APR variance % (nature),Consultancy (p.38): variance / revised = published %,-8.0,-8.044,-0.044,0.104,PASS,APR p.38,CERN computes % on unrounded figures; tolerance = rounding of the variance / revised budget
+E. APR variance (nature),Contribution to health insurance for pensioners (p.40): out-turn - revised = published variance,0.002,0.002,-0.0,0.002,PASS,APR p.40,
+E. APR variance % (nature),Contribution to health insurance for pensioners (p.40): variance / revised = published %,0.0,0.008,0.008,0.104,PASS,APR p.40,CERN computes % on unrounded figures; tolerance = rounding of the variance / revised budget
+E. APR variance (nature),Contribution to health insurance for pensioners incl. long-term care (p.40): out-turn - revised = published variance,0.004,0.004,0.0,0.002,PASS,APR p.40,
+E. APR variance % (nature),Contribution to health insurance for pensioners incl. long-term care (p.40): variance / revised = published %,0.0,0.014,0.014,0.103,PASS,APR p.40,CERN computes % on unrounded figures; tolerance = rounding of the variance / revised budget
+E. APR variance (nature),Contribution to long-term care for pensioners (p.40): out-turn - revised = published variance,0.002,0.002,-0.0,0.002,PASS,APR p.40,
+E. APR variance % (nature),Contribution to long-term care for pensioners (p.40): variance / revised = published %,0.1,0.074,-0.026,0.137,PASS,APR p.40,CERN computes % on unrounded figures; tolerance = rounding of the variance / revised budget
+E. APR variance (nature),Contribution to saved leave schemes (p.40): out-turn - revised = published variance,-0.346,-0.346,-0.0,0.002,PASS,APR p.40,
+E. APR variance % (nature),Contribution to saved leave schemes (p.40): variance / revised = published %,4.6,4.592,-0.008,0.113,PASS,APR p.40,CERN computes % on unrounded figures; tolerance = rounding of the variance / revised budget
+E. APR variance (nature),Contributions to collaborations (p.38): out-turn - revised = published variance,-1.064,-1.064,0.0,0.002,PASS,APR p.38,
+E. APR variance % (nature),Contributions to collaborations (p.38): variance / revised = published %,-18.7,-18.716,-0.016,0.118,PASS,APR p.38,CERN computes % on unrounded figures; tolerance = rounding of the variance / revised budget
+E. APR variance (nature),Electricity (baseload) (p.43): out-turn - revised = published variance,0.4,0.4,-0.0,0.15,PASS,APR p.43,
+E. APR variance % (nature),Electricity (baseload) (p.43): variance / revised = published %,5.2,5.195,-0.005,1.399,PASS,APR p.43,CERN computes % on unrounded figures; tolerance = rounding of the variance / revised budget
+E. APR variance (nature),"Electricity, heating gas and water (p.38): out-turn - revised = published variance",-1.055,-1.055,0.0,0.002,PASS,APR p.38,
+E. APR variance % (nature),"Electricity, heating gas and water (p.38): variance / revised = published %",-1.1,-1.135,-0.035,0.101,PASS,APR p.38,CERN computes % on unrounded figures; tolerance = rounding of the variance / revised budget
+E. APR variance (nature),Energy and water (baseload) (p.43): out-turn - revised = published variance,-0.4,-0.4,-0.0,0.15,PASS,APR p.43,
+E. APR variance % (nature),Energy and water (baseload) (p.43): variance / revised = published %,-2.2,-2.516,-0.316,0.729,PASS,APR p.43,CERN computes % on unrounded figures; tolerance = rounding of the variance / revised budget
+E. APR variance (nature),Energy for basic programmes (p.43): out-turn - revised = published variance,-1.3,-1.3,0.0,0.15,PASS,APR p.43,
+E. APR variance % (nature),Energy for basic programmes (p.43): variance / revised = published %,-1.7,-1.686,0.014,0.23,PASS,APR p.43,CERN computes % on unrounded figures; tolerance = rounding of the variance / revised budget
+E. APR variance (nature),Experimental areas (p.43): out-turn - revised = published variance,-2.0,-2.0,0.0,0.15,PASS,APR p.43,
+E. APR variance % (nature),Experimental areas (p.43): variance / revised = published %,-9.7,-9.901,-0.201,0.595,PASS,APR p.43,CERN computes % on unrounded figures; tolerance = rounding of the variance / revised budget
+E. APR variance (nature),Family and child allowances (p.40): out-turn - revised = published variance,-1.153,-1.153,0.0,0.002,PASS,APR p.40,
+E. APR variance % (nature),Family and child allowances (p.40): variance / revised = published %,-4.3,-4.262,0.038,0.104,PASS,APR p.40,CERN computes % on unrounded figures; tolerance = rounding of the variance / revised budget
+E. APR variance (nature),Fellows and graduates (p.38): out-turn - revised = published variance,-2.366,-2.366,0.0,0.002,PASS,APR p.38,
+E. APR variance % (nature),Fellows and graduates (p.38): variance / revised = published %,-2.0,-1.988,0.012,0.101,PASS,APR p.38,CERN computes % on unrounded figures; tolerance = rounding of the variance / revised budget
+E. APR variance (nature),"Goods, consumables and supplies (p.38): out-turn - revised = published variance",-87.285,-87.285,-0.0,0.002,PASS,APR p.38,
+E. APR variance % (nature),"Goods, consumables and supplies (p.38): variance / revised = published %",-23.0,-22.996,0.004,0.1,PASS,APR p.38,CERN computes % on unrounded figures; tolerance = rounding of the variance / revised budget
+E. APR variance (nature),Health insurance (p.40): out-turn - revised = published variance,-0.191,-0.191,0.0,0.002,PASS,APR p.40,
+E. APR variance % (nature),Health insurance (p.40): variance / revised = published %,-0.6,-0.637,-0.037,0.103,PASS,APR p.40,CERN computes % on unrounded figures; tolerance = rounding of the variance / revised budget
+E. APR variance (nature),Heating oil and gas (p.43): out-turn - revised = published variance,-0.9,-0.9,-0.0,0.15,PASS,APR p.43,
+E. APR variance % (nature),Heating oil and gas (p.43): variance / revised = published %,-19.7,-20.455,-0.755,2.373,PASS,APR p.43,CERN computes % on unrounded figures; tolerance = rounding of the variance / revised budget
+E. APR variance (nature),Helium and nitrogen (p.38): out-turn - revised = published variance,-0.601,-0.601,0.0,0.002,PASS,APR p.38,
+E. APR variance % (nature),Helium and nitrogen (p.38): variance / revised = published %,-17.1,-17.098,0.002,0.128,PASS,APR p.38,CERN computes % on unrounded figures; tolerance = rounding of the variance / revised budget
+E. APR variance (nature),In-kind (FIPOI interest 0%) (p.38): out-turn - revised = published variance,0.001,0.001,-0.0,0.002,PASS,APR p.38,
+E. APR variance % (nature),In-kind (FIPOI interest 0%) (p.38): variance / revised = published %,0.1,0.076,-0.024,0.176,PASS,APR p.38,CERN computes % on unrounded figures; tolerance = rounding of the variance / revised budget
+E. APR variance (nature),Industrial services (p.38): out-turn - revised = published variance,0.577,0.577,-0.0,0.002,PASS,APR p.38,
+E. APR variance % (nature),Industrial services (p.38): variance / revised = published %,0.5,0.467,-0.033,0.101,PASS,APR p.38,CERN computes % on unrounded figures; tolerance = rounding of the variance / revised budget
+E. APR variance (nature),Installation and removal costs (p.40): out-turn - revised = published variance,0.888,0.888,-0.0,0.002,PASS,APR p.40,
+E. APR variance % (nature),Installation and removal costs (p.40): variance / revised = published %,63.6,63.656,0.056,0.172,PASS,APR p.40,CERN computes % on unrounded figures; tolerance = rounding of the variance / revised budget
+E. APR variance (nature),"Installation, recruitment and termination of contracts (p.40): out-turn - revised = published variance",1.624,1.624,-0.0,0.002,PASS,APR p.40,
+E. APR variance % (nature),"Installation, recruitment and termination of contracts (p.40): variance / revised = published %",16.0,16.016,0.016,0.11,PASS,APR p.40,CERN computes % on unrounded figures; tolerance = rounding of the variance / revised budget
+E. APR variance (nature),Interest and financial costs (p.38): out-turn - revised = published variance,3.79,3.79,0.0,0.002,PASS,APR p.38,
+E. APR variance % (nature),Interest and financial costs (p.38): variance / revised = published %,162.0,161.966,-0.034,0.143,PASS,APR p.38,CERN computes % on unrounded figures; tolerance = rounding of the variance / revised budget
+E. APR variance (nature),Internal taxation (p.40): out-turn - revised = published variance,0.191,0.191,-0.0,0.002,PASS,APR p.40,
+E. APR variance % (nature),Internal taxation (p.40): variance / revised = published %,0.5,0.503,0.003,0.103,PASS,APR p.40,CERN computes % on unrounded figures; tolerance = rounding of the variance / revised budget
+E. APR variance (nature),LHC (p.43): out-turn - revised = published variance,0.0,0.0,0.0,0.15,PASS,APR p.43,
+E. APR variance % (nature),LHC (p.43): variance / revised = published %,0.1,0.0,-0.1,0.429,PASS,APR p.43,CERN computes % on unrounded figures; tolerance = rounding of the variance / revised budget
+E. APR variance (nature),Materials expenses (p.38): out-turn - revised = published variance,-87.804,-87.804,0.0,0.002,PASS,APR p.38,
+E. APR variance % (nature),Materials expenses (p.38): variance / revised = published %,-10.6,-10.587,0.013,0.1,PASS,APR p.38,CERN computes % on unrounded figures; tolerance = rounding of the variance / revised budget
+E. APR variance (nature),Miscellaneous (p.38): out-turn - revised = published variance,4.798,4.798,0.0,0.002,PASS,APR p.38,
+E. APR variance % (nature),Miscellaneous (p.38): variance / revised = published %,11.2,11.15,-0.05,0.102,PASS,APR p.38,CERN computes % on unrounded figures; tolerance = rounding of the variance / revised budget
+E. APR variance (nature),Non-resident allowances / international indemnities (p.40): out-turn - revised = published variance,-0.946,-0.946,-0.0,0.002,PASS,APR p.40,
+E. APR variance % (nature),Non-resident allowances / international indemnities (p.40): variance / revised = published %,-5.0,-4.952,0.048,0.105,PASS,APR p.40,CERN computes % on unrounded figures; tolerance = rounding of the variance / revised budget
+E. APR variance (nature),Other financial expenses (p.38): out-turn - revised = published variance,3.648,3.648,0.0,0.002,PASS,APR p.38,
+E. APR variance % (nature),Other financial expenses (p.38): variance / revised = published %,357.6,357.647,0.047,0.198,PASS,APR p.38,CERN computes % on unrounded figures; tolerance = rounding of the variance / revised budget
+E. APR variance (nature),Other overheads (p.38): out-turn - revised = published variance,1.581,1.581,0.0,0.002,PASS,APR p.38,
+E. APR variance % (nature),Other overheads (p.38): variance / revised = published %,2.1,2.095,-0.005,0.101,PASS,APR p.38,CERN computes % on unrounded figures; tolerance = rounding of the variance / revised budget
+E. APR variance (nature),Overtime (p.40): out-turn - revised = published variance,-0.139,-0.139,0.0,0.002,PASS,APR p.40,
+E. APR variance % (nature),Overtime (p.40): variance / revised = published %,-5.6,-5.56,0.04,0.14,PASS,APR p.40,CERN computes % on unrounded figures; tolerance = rounding of the variance / revised budget
+E. APR variance (nature),PS (p.43): out-turn - revised = published variance,1.0,0.9,-0.1,0.15,PASS,APR p.43,
+E. APR variance % (nature),PS (p.43): variance / revised = published %,25.9,23.684,-2.216,2.732,PASS,APR p.43,CERN computes % on unrounded figures; tolerance = rounding of the variance / revised budget
+E. APR variance (nature),Pension Fund (p.40): out-turn - revised = published variance,-1.096,-1.096,-0.0,0.002,PASS,APR p.40,
+E. APR variance % (nature),Pension Fund (p.40): variance / revised = published %,-1.1,-1.124,-0.024,0.101,PASS,APR p.40,CERN computes % on unrounded figures; tolerance = rounding of the variance / revised budget
+E. APR variance (nature),Performance payment (non-pensionable) (p.40): out-turn - revised = published variance,-0.003,-0.003,-0.0,0.002,PASS,APR p.40,
+E. APR variance % (nature),Performance payment (non-pensionable) (p.40): variance / revised = published %,-0.1,-0.064,0.036,0.121,PASS,APR p.40,CERN computes % on unrounded figures; tolerance = rounding of the variance / revised budget
+E. APR variance (nature),SPS (p.43): out-turn - revised = published variance,0.4,0.4,-0.0,0.15,PASS,APR p.43,
+E. APR variance % (nature),SPS (p.43): variance / revised = published %,2.2,2.247,0.047,0.662,PASS,APR p.43,CERN computes % on unrounded figures; tolerance = rounding of the variance / revised budget
+E. APR variance (nature),Service contracts (p.38): out-turn - revised = published variance,0.037,0.037,0.0,0.002,PASS,APR p.38,
+E. APR variance % (nature),Service contracts (p.38): variance / revised = published %,0.0,0.032,0.032,0.101,PASS,APR p.38,CERN computes % on unrounded figures; tolerance = rounding of the variance / revised budget
+E. APR variance (nature),Short-term interest (p.38): out-turn - revised = published variance,0.142,0.142,0.0,0.002,PASS,APR p.38,
+E. APR variance (nature),Social contributions (p.40): out-turn - revised = published variance,-1.287,-1.287,0.0,0.002,PASS,APR p.40,
+E. APR variance % (nature),Social contributions (p.40): variance / revised = published %,-1.0,-1.009,-0.009,0.101,PASS,APR p.40,CERN computes % on unrounded figures; tolerance = rounding of the variance / revised budget
+E. APR variance (nature),Special allowances (p.40): out-turn - revised = published variance,1.08,1.08,0.0,0.002,PASS,APR p.40,
+E. APR variance % (nature),Special allowances (p.40): variance / revised = published %,26.3,26.341,0.041,0.124,PASS,APR p.40,CERN computes % on unrounded figures; tolerance = rounding of the variance / revised budget
+E. APR variance (nature),Staff members (p.40): out-turn - revised = published variance,-0.558,-0.558,0.0,0.002,PASS,APR p.40,
+E. APR variance % (nature),Staff members (p.40): variance / revised = published %,-0.1,-0.097,0.003,0.1,PASS,APR p.40,CERN computes % on unrounded figures; tolerance = rounding of the variance / revised budget
+E. APR variance (nature),Temporary labour (p.38): out-turn - revised = published variance,0.54,0.54,0.0,0.002,PASS,APR p.38,
+E. APR variance % (nature),Temporary labour (p.38): variance / revised = published %,8.0,8.006,0.006,0.115,PASS,APR p.38,CERN computes % on unrounded figures; tolerance = rounding of the variance / revised budget
+E. APR variance (nature),Termination allowances (p.40): out-turn - revised = published variance,0.737,0.737,0.0,0.002,PASS,APR p.40,
+E. APR variance % (nature),Termination allowances (p.40): variance / revised = published %,8.4,8.428,0.028,0.111,PASS,APR p.40,CERN computes % on unrounded figures; tolerance = rounding of the variance / revised budget
+E. APR variance (nature),Total energy (p.43): out-turn - revised = published variance,-1.6,-1.7,-0.1,0.15,PASS,APR p.43,
+E. APR variance % (nature),Total energy (p.43): variance / revised = published %,-1.8,-1.828,-0.028,0.208,PASS,APR p.43,CERN computes % on unrounded figures; tolerance = rounding of the variance / revised budget
+E. APR variance (nature),Total materials (p.38): out-turn - revised = published variance,-84.014,-84.014,-0.0,0.002,PASS,APR p.38,
+E. APR variance % (nature),Total materials (p.38): variance / revised = published %,-10.1,-10.101,-0.001,0.1,PASS,APR p.38,CERN computes % on unrounded figures; tolerance = rounding of the variance / revised budget
+E. APR variance (nature),Total personnel (p.40): out-turn - revised = published variance,0.624,0.624,-0.0,0.002,PASS,APR p.40,
+E. APR variance % (nature),Total personnel (p.40): variance / revised = published %,0.1,0.096,-0.004,0.1,PASS,APR p.40,CERN computes % on unrounded figures; tolerance = rounding of the variance / revised budget
+E. APR variance (nature),Various allowances (p.40): out-turn - revised = published variance,-0.22,-0.22,0.0,0.002,PASS,APR p.40,
+E. APR variance % (nature),Various allowances (p.40): variance / revised = published %,-1.0,-1.047,-0.047,0.105,PASS,APR p.40,CERN computes % on unrounded figures; tolerance = rounding of the variance / revised budget
+E. APR variance (nature),Water and waste water (p.43): out-turn - revised = published variance,0.1,0.1,0.0,0.15,PASS,APR p.43,
+E. APR variance % (nature),Water and waste water (p.43): variance / revised = published %,2.9,2.632,-0.268,2.732,PASS,APR p.43,CERN computes % on unrounded figures; tolerance = rounding of the variance / revised budget
+F. Cross-table,APR Final Budget: total materials + total personnel (by nature) = total expenses (by programme),1490.1,1490.145,0.045,0.1,PASS,APR p.38 + p.40 vs p.27,
+F. Cross-table,APR Revised Budget: total materials + total personnel (by nature) = total expenses (by programme),1481.8,1481.805,0.005,0.1,PASS,APR p.38 + p.40 vs p.27,
+F. Cross-table,APR Out-Turn: total materials + total personnel (by nature) = total expenses (by programme),1398.4,1398.415,0.015,0.1,PASS,APR p.38 + p.40 vs p.27,
+F. Cross-document,MTP opening cumulative deficit (end-2025) = APR 2025 out-turn cumulative,-220.4,-220.4,0.0,0.0,PASS,MTP p.32 vs APR p.27,
+F. Cross-document,"MTP revenues 2026 (Revised) - FB26 revenues 2026 (Final): restatement, info only",1444.5,1463.2,18.7,1000000000.0,PASS,MTP p.28 vs FB26 p.10,Not expected to match: MTP shows the June 2026 Revised Budget

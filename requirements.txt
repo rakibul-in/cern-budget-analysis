@@ -1,0 +1,7 @@
+# Python packages for the CERN budget project (scripts, model build and dashboard)
+pandas==3.1.2
+plotly==7.2.0
+streamlit==1.68.0
+openpyxl==3.1.5
+pdfplumber==0.11.11
+formulas==1.3.4

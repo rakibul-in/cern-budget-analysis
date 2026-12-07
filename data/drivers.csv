@@ -1,0 +1,84 @@
+driver,year,value,unit,basis,source_document,source_page,printed_page,source_table,note
+Electricity: Market price purchase,2026,65.0,€/MWh,CERN assumption,Medium-Term Plan 2027–2031 and Draft Budget 2027,26,22.0,Table f: Electricity tariffs and expenses,Tariff of 65 €/MWh used from 2029 (MTP p.22 comments)
+Electricity: Market price purchase,2027,67.7,€/MWh,CERN assumption,Medium-Term Plan 2027–2031 and Draft Budget 2027,26,22.0,Table f: Electricity tariffs and expenses,Tariff of 65 €/MWh used from 2029 (MTP p.22 comments)
+Electricity: Market price purchase,2028,66.6,€/MWh,CERN assumption,Medium-Term Plan 2027–2031 and Draft Budget 2027,26,22.0,Table f: Electricity tariffs and expenses,Tariff of 65 €/MWh used from 2029 (MTP p.22 comments)
+Electricity: Market price purchase,2029,65.0,€/MWh,CERN assumption,Medium-Term Plan 2027–2031 and Draft Budget 2027,26,22.0,Table f: Electricity tariffs and expenses,Tariff of 65 €/MWh used from 2029 (MTP p.22 comments)
+Electricity: Market price purchase,2030,65.0,€/MWh,CERN assumption,Medium-Term Plan 2027–2031 and Draft Budget 2027,26,22.0,Table f: Electricity tariffs and expenses,Tariff of 65 €/MWh used from 2029 (MTP p.22 comments)
+Electricity: Market price purchase,2031,65.0,€/MWh,CERN assumption,Medium-Term Plan 2027–2031 and Draft Budget 2027,26,22.0,Table f: Electricity tariffs and expenses,Tariff of 65 €/MWh used from 2029 (MTP p.22 comments)
+Electricity: Market price purchase,2032,65.0,€/MWh,CERN assumption,Medium-Term Plan 2027–2031 and Draft Budget 2027,26,22.0,Table f: Electricity tariffs and expenses,Tariff of 65 €/MWh used from 2029 (MTP p.22 comments)
+Electricity: Market price purchase,2033,65.0,€/MWh,CERN assumption,Medium-Term Plan 2027–2031 and Draft Budget 2027,26,22.0,Table f: Electricity tariffs and expenses,Tariff of 65 €/MWh used from 2029 (MTP p.22 comments)
+Electricity: Market price purchase,2034,65.0,€/MWh,CERN assumption,Medium-Term Plan 2027–2031 and Draft Budget 2027,26,22.0,Table f: Electricity tariffs and expenses,Tariff of 65 €/MWh used from 2029 (MTP p.22 comments)
+Electricity: Market price purchase,2035,65.0,€/MWh,CERN assumption,Medium-Term Plan 2027–2031 and Draft Budget 2027,26,22.0,Table f: Electricity tariffs and expenses,Tariff of 65 €/MWh used from 2029 (MTP p.22 comments)
+Electricity: Market price purchase,2036,65.0,€/MWh,CERN assumption,Medium-Term Plan 2027–2031 and Draft Budget 2027,26,22.0,Table f: Electricity tariffs and expenses,Tariff of 65 €/MWh used from 2029 (MTP p.22 comments)
+Electricity: CEE,2026,9.5,€/MWh,CERN assumption,Medium-Term Plan 2027–2031 and Draft Budget 2027,26,22.0,Table f: Electricity tariffs and expenses,
+Electricity: CEE,2027,9.3,€/MWh,CERN assumption,Medium-Term Plan 2027–2031 and Draft Budget 2027,26,22.0,Table f: Electricity tariffs and expenses,
+Electricity: CEE,2028,9.3,€/MWh,CERN assumption,Medium-Term Plan 2027–2031 and Draft Budget 2027,26,22.0,Table f: Electricity tariffs and expenses,
+Electricity: CEE,2029,10.0,€/MWh,CERN assumption,Medium-Term Plan 2027–2031 and Draft Budget 2027,26,22.0,Table f: Electricity tariffs and expenses,
+Electricity: CEE,2030,10.0,€/MWh,CERN assumption,Medium-Term Plan 2027–2031 and Draft Budget 2027,26,22.0,Table f: Electricity tariffs and expenses,
+Electricity: CEE,2031,12.0,€/MWh,CERN assumption,Medium-Term Plan 2027–2031 and Draft Budget 2027,26,22.0,Table f: Electricity tariffs and expenses,
+Electricity: CEE,2032,12.0,€/MWh,CERN assumption,Medium-Term Plan 2027–2031 and Draft Budget 2027,26,22.0,Table f: Electricity tariffs and expenses,
+Electricity: CEE,2033,12.0,€/MWh,CERN assumption,Medium-Term Plan 2027–2031 and Draft Budget 2027,26,22.0,Table f: Electricity tariffs and expenses,
+Electricity: CEE,2034,12.0,€/MWh,CERN assumption,Medium-Term Plan 2027–2031 and Draft Budget 2027,26,22.0,Table f: Electricity tariffs and expenses,
+Electricity: CEE,2035,12.0,€/MWh,CERN assumption,Medium-Term Plan 2027–2031 and Draft Budget 2027,26,22.0,Table f: Electricity tariffs and expenses,
+Electricity: CEE,2036,14.0,€/MWh,CERN assumption,Medium-Term Plan 2027–2031 and Draft Budget 2027,26,22.0,Table f: Electricity tariffs and expenses,
+Electricity: Capacity,2026,0.3,€/MWh,CERN assumption,Medium-Term Plan 2027–2031 and Draft Budget 2027,26,22.0,Table f: Electricity tariffs and expenses,
+Electricity: Capacity,2027,5.0,€/MWh,CERN assumption,Medium-Term Plan 2027–2031 and Draft Budget 2027,26,22.0,Table f: Electricity tariffs and expenses,
+Electricity: Capacity,2028,5.0,€/MWh,CERN assumption,Medium-Term Plan 2027–2031 and Draft Budget 2027,26,22.0,Table f: Electricity tariffs and expenses,
+Electricity: Capacity,2029,5.0,€/MWh,CERN assumption,Medium-Term Plan 2027–2031 and Draft Budget 2027,26,22.0,Table f: Electricity tariffs and expenses,
+Electricity: Capacity,2030,5.0,€/MWh,CERN assumption,Medium-Term Plan 2027–2031 and Draft Budget 2027,26,22.0,Table f: Electricity tariffs and expenses,
+Electricity: Capacity,2031,5.0,€/MWh,CERN assumption,Medium-Term Plan 2027–2031 and Draft Budget 2027,26,22.0,Table f: Electricity tariffs and expenses,
+Electricity: Capacity,2032,5.0,€/MWh,CERN assumption,Medium-Term Plan 2027–2031 and Draft Budget 2027,26,22.0,Table f: Electricity tariffs and expenses,
+Electricity: Capacity,2033,5.0,€/MWh,CERN assumption,Medium-Term Plan 2027–2031 and Draft Budget 2027,26,22.0,Table f: Electricity tariffs and expenses,
+Electricity: Capacity,2034,5.0,€/MWh,CERN assumption,Medium-Term Plan 2027–2031 and Draft Budget 2027,26,22.0,Table f: Electricity tariffs and expenses,
+Electricity: Capacity,2035,5.0,€/MWh,CERN assumption,Medium-Term Plan 2027–2031 and Draft Budget 2027,26,22.0,Table f: Electricity tariffs and expenses,
+Electricity: Capacity,2036,5.0,€/MWh,CERN assumption,Medium-Term Plan 2027–2031 and Draft Budget 2027,26,22.0,Table f: Electricity tariffs and expenses,
+Electricity: Transmission,2026,1.1,€/MWh,CERN assumption,Medium-Term Plan 2027–2031 and Draft Budget 2027,26,22.0,Table f: Electricity tariffs and expenses,
+Electricity: Transmission,2027,1.2,€/MWh,CERN assumption,Medium-Term Plan 2027–2031 and Draft Budget 2027,26,22.0,Table f: Electricity tariffs and expenses,
+Electricity: Transmission,2028,1.2,€/MWh,CERN assumption,Medium-Term Plan 2027–2031 and Draft Budget 2027,26,22.0,Table f: Electricity tariffs and expenses,
+Electricity: Transmission,2029,4.3,€/MWh,CERN assumption,Medium-Term Plan 2027–2031 and Draft Budget 2027,26,22.0,Table f: Electricity tariffs and expenses,
+Electricity: Transmission,2030,4.2,€/MWh,CERN assumption,Medium-Term Plan 2027–2031 and Draft Budget 2027,26,22.0,Table f: Electricity tariffs and expenses,
+Electricity: Transmission,2031,1.1,€/MWh,CERN assumption,Medium-Term Plan 2027–2031 and Draft Budget 2027,26,22.0,Table f: Electricity tariffs and expenses,
+Electricity: Transmission,2032,1.1,€/MWh,CERN assumption,Medium-Term Plan 2027–2031 and Draft Budget 2027,26,22.0,Table f: Electricity tariffs and expenses,
+Electricity: Transmission,2033,1.1,€/MWh,CERN assumption,Medium-Term Plan 2027–2031 and Draft Budget 2027,26,22.0,Table f: Electricity tariffs and expenses,
+Electricity: Transmission,2034,1.2,€/MWh,CERN assumption,Medium-Term Plan 2027–2031 and Draft Budget 2027,26,22.0,Table f: Electricity tariffs and expenses,
+Electricity: Transmission,2035,1.2,€/MWh,CERN assumption,Medium-Term Plan 2027–2031 and Draft Budget 2027,26,22.0,Table f: Electricity tariffs and expenses,
+Electricity: Transmission,2036,4.2,€/MWh,CERN assumption,Medium-Term Plan 2027–2031 and Draft Budget 2027,26,22.0,Table f: Electricity tariffs and expenses,
+Electricity: PPA including aggregation,2026,105.0,€/MWh,CERN assumption,Medium-Term Plan 2027–2031 and Draft Budget 2027,26,22.0,Table f: Electricity tariffs and expenses,
+Electricity: PPA including aggregation,2027,79.0,€/MWh,CERN assumption,Medium-Term Plan 2027–2031 and Draft Budget 2027,26,22.0,Table f: Electricity tariffs and expenses,
+Electricity: PPA including aggregation,2028,79.0,€/MWh,CERN assumption,Medium-Term Plan 2027–2031 and Draft Budget 2027,26,22.0,Table f: Electricity tariffs and expenses,
+Electricity: PPA including aggregation,2029,99.0,€/MWh,CERN assumption,Medium-Term Plan 2027–2031 and Draft Budget 2027,26,22.0,Table f: Electricity tariffs and expenses,
+Electricity: PPA including aggregation,2030,99.0,€/MWh,CERN assumption,Medium-Term Plan 2027–2031 and Draft Budget 2027,26,22.0,Table f: Electricity tariffs and expenses,
+Electricity: PPA including aggregation,2031,99.0,€/MWh,CERN assumption,Medium-Term Plan 2027–2031 and Draft Budget 2027,26,22.0,Table f: Electricity tariffs and expenses,
+Electricity: PPA including aggregation,2032,99.0,€/MWh,CERN assumption,Medium-Term Plan 2027–2031 and Draft Budget 2027,26,22.0,Table f: Electricity tariffs and expenses,
+Electricity: PPA including aggregation,2033,99.0,€/MWh,CERN assumption,Medium-Term Plan 2027–2031 and Draft Budget 2027,26,22.0,Table f: Electricity tariffs and expenses,
+Electricity: PPA including aggregation,2034,79.0,€/MWh,CERN assumption,Medium-Term Plan 2027–2031 and Draft Budget 2027,26,22.0,Table f: Electricity tariffs and expenses,
+Electricity: PPA including aggregation,2035,79.0,€/MWh,CERN assumption,Medium-Term Plan 2027–2031 and Draft Budget 2027,26,22.0,Table f: Electricity tariffs and expenses,
+Electricity: PPA including aggregation,2036,99.0,€/MWh,CERN assumption,Medium-Term Plan 2027–2031 and Draft Budget 2027,26,22.0,Table f: Electricity tariffs and expenses,
+Electricity: CERN average electricity cost,2026,73.6,€/MWh,CERN assumption,Medium-Term Plan 2027–2031 and Draft Budget 2027,26,22.0,Table f: Electricity tariffs and expenses,
+Electricity: CERN average electricity cost,2027,85.1,€/MWh,CERN assumption,Medium-Term Plan 2027–2031 and Draft Budget 2027,26,22.0,Table f: Electricity tariffs and expenses,
+Electricity: CERN average electricity cost,2028,84.6,€/MWh,CERN assumption,Medium-Term Plan 2027–2031 and Draft Budget 2027,26,22.0,Table f: Electricity tariffs and expenses,
+Electricity: CERN average electricity cost,2029,89.4,€/MWh,CERN assumption,Medium-Term Plan 2027–2031 and Draft Budget 2027,26,22.0,Table f: Electricity tariffs and expenses,
+Electricity: CERN average electricity cost,2030,86.9,€/MWh,CERN assumption,Medium-Term Plan 2027–2031 and Draft Budget 2027,26,22.0,Table f: Electricity tariffs and expenses,
+Electricity: CERN average electricity cost,2031,84.9,€/MWh,CERN assumption,Medium-Term Plan 2027–2031 and Draft Budget 2027,26,22.0,Table f: Electricity tariffs and expenses,
+Electricity: CERN average electricity cost,2032,85.0,€/MWh,CERN assumption,Medium-Term Plan 2027–2031 and Draft Budget 2027,26,22.0,Table f: Electricity tariffs and expenses,
+Electricity: CERN average electricity cost,2033,83.9,€/MWh,CERN assumption,Medium-Term Plan 2027–2031 and Draft Budget 2027,26,22.0,Table f: Electricity tariffs and expenses,
+Electricity: CERN average electricity cost,2034,90.7,€/MWh,CERN assumption,Medium-Term Plan 2027–2031 and Draft Budget 2027,26,22.0,Table f: Electricity tariffs and expenses,
+Electricity: CERN average electricity cost,2035,85.5,€/MWh,CERN assumption,Medium-Term Plan 2027–2031 and Draft Budget 2027,26,22.0,Table f: Electricity tariffs and expenses,
+Electricity: CERN average electricity cost,2036,89.8,€/MWh,CERN assumption,Medium-Term Plan 2027–2031 and Draft Budget 2027,26,22.0,Table f: Electricity tariffs and expenses,
+Electricity: Total electricity cost,2026,73.9,MCHF,CERN assumption,Medium-Term Plan 2027–2031 and Draft Budget 2027,26,22.0,Table f: Electricity tariffs and expenses,
+Electricity: Total electricity cost,2027,33.9,MCHF,CERN assumption,Medium-Term Plan 2027–2031 and Draft Budget 2027,26,22.0,Table f: Electricity tariffs and expenses,
+Electricity: Total electricity cost,2028,41.2,MCHF,CERN assumption,Medium-Term Plan 2027–2031 and Draft Budget 2027,26,22.0,Table f: Electricity tariffs and expenses,
+Electricity: Total electricity cost,2029,80.7,MCHF,CERN assumption,Medium-Term Plan 2027–2031 and Draft Budget 2027,26,22.0,Table f: Electricity tariffs and expenses,
+Electricity: Total electricity cost,2030,115.3,MCHF,CERN assumption,Medium-Term Plan 2027–2031 and Draft Budget 2027,26,22.0,Table f: Electricity tariffs and expenses,
+Electricity: Total electricity cost,2031,119.0,MCHF,CERN assumption,Medium-Term Plan 2027–2031 and Draft Budget 2027,26,22.0,Table f: Electricity tariffs and expenses,
+Electricity: Total electricity cost,2032,119.4,MCHF,CERN assumption,Medium-Term Plan 2027–2031 and Draft Budget 2027,26,22.0,Table f: Electricity tariffs and expenses,
+Electricity: Total electricity cost,2033,117.6,MCHF,CERN assumption,Medium-Term Plan 2027–2031 and Draft Budget 2027,26,22.0,Table f: Electricity tariffs and expenses,
+Electricity: Total electricity cost,2034,46.2,MCHF,CERN assumption,Medium-Term Plan 2027–2031 and Draft Budget 2027,26,22.0,Table f: Electricity tariffs and expenses,
+Electricity: Total electricity cost,2035,67.3,MCHF,CERN assumption,Medium-Term Plan 2027–2031 and Draft Budget 2027,26,22.0,Table f: Electricity tariffs and expenses,
+Electricity: Total electricity cost,2036,121.5,MCHF,CERN assumption,Medium-Term Plan 2027–2031 and Draft Budget 2027,26,22.0,Table f: Electricity tariffs and expenses,
+Indexation of Member/Associate Member State contributions,2026,0.39,%,CERN (Final Budget 2026),Final Budget 2026,1,,Cover page (resolution),Indexation in line with the 'corridor principle' (CERN/FC/5644-CERN/3023)
+Cost-variation index: personnel budget,2026,1.24,%,CERN (Final Budget 2026),Final Budget 2026,8,4.0,Introduction: Changes in expenses,Subject to Council approval (CERN/FC/6962-CERN/3953)
+Cost-variation index: materials budget,2026,-0.26,%,CERN (Final Budget 2026),Final Budget 2026,8,4.0,Introduction: Changes in expenses,Subject to Council approval (CERN/FC/6962-CERN/3953)
+Cost-variation index: energy (overall impact),2026,8.0,%,CERN (Final Budget 2026),Final Budget 2026,31,27.0,Comments on Figure 7,'overall impact on energy of +8% as shown in the Cost-Variation Index for 2026'
+Recapitalisation of Pension Fund (annual),2026-2036,-60.0,MCHF,CERN plan,Medium-Term Plan 2027–2031 and Draft Budget 2027,36,32.0,Figure 2: Estimated expenses and budget balances,Constant -60.0 MCHF in every plan year
+Price basis of MTP plan years,2027-2036,,,CERN plan,Medium-Term Plan 2027–2031 and Draft Budget 2027,36,32.0,Figure 2: Estimated expenses and budget balances,All plan years in constant 2026 prices; energy and water in 2027 prices; no cost-variation index applied to future years
